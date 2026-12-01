@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T05:26:19.354Z",
+ "generated": "2026-12-01T05:32:22.222Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -659,6 +659,26 @@
    },
    "judge": {
     "what": "a filing is verified only when the mind keeps its oath, recalls what its card claims, and says \"I can't tell\" outside its portfolio"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "ministry-secretary",
+   "repo": "sjgant80-hub/ministry-secretary",
+   "kind": "repo",
+   "purpose": "A router asks one AI and trusts it. The Secretary names the same AI to lead, asks the whole room, cross-examines it when the lead and a second house do not agree, and says so when it cannot tell. Its claims against three mixtures of experts are registered before the sealed sitting.",
+   "lane": {
+    "id": "ministry-secretary-rulings",
+    "accepts": "a record of one ruling: the minds and their houses, the lead, each mind's first answer, the second round's picks or null, and whether the record claims the answer was kept",
+    "refuses": "anything that is not a whole record of a ruling"
+   },
+   "interface": {
+    "in": "{\"minds\":[{\"name\":\"mind-1\",\"house\":\"house-a\"},{\"name\":\"mind-2\",\"house\":\"house-a\"},{\"name\":\"mind-3\",\"house\":\"house-b\"},{\"name\":\"mind-4\",\"house\":\"house-c\"}],\"lead\":\"mind-3\",\"outputs\":[\"Lyon\",\"Lyon\",\"Rome\",\"Paris\"],\"replies\":[\"Paris\",\"Paris\",\"Paris\",\"Lyon\"],\"claim\":{\"kept\":true,\"answer\":\"paris\"}}",
+    "out": "verified when the rule, run again on the same answers, gives what the record claims; unverified when it does not; refused when what is given is not a whole record of a ruling"
+   },
+   "judge": {
+    "what": "a record of one ruling is verified only when the Secretary's rule, run again on the same answers, keeps or flags as the record claims, with the same answer"
    },
    "escalate": "kar",
    "verdict": "cell"
