@@ -1,15 +1,21 @@
 {
- "generated": "2026-12-02T05:31:33.075Z",
- "scanned": 1802,
+ "generated": "2026-12-03T05:32:09.869Z",
+ "scanned": 1804,
  "archived": 135,
- "live": 1667,
- "declared": 44,
+ "live": 1669,
+ "declared": 45,
  "describes": 44,
  "admitted": 44,
- "notAdmitted": 0,
+ "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1623,
+ "genomeLess": 1624,
  "cells": [
+  {
+   "name": "assertion-store",
+   "lane": "",
+   "describes": false,
+   "verdict": "part"
+  },
   {
    "name": "break-it",
    "lane": "raw-packet-ingest",
@@ -281,6 +287,20 @@
  "scope": "public repositories",
  "checks": [
   {
+   "name": "assertion-store",
+   "line": "NOT ADMITTED: a part (0 of 4: describe no, verify no, prune no, boundary no)",
+   "reasons": [
+    "describe: genome must be \"1\"; name must be a lower-case slug; kind must be one of repo, agent, contract, model, tool, service; purpose must say what it does in 20 to 400 characters; lane.id must be a lower-case slug; lane.accepts must say what it takes; lane.refuses must say what it turns away; interface.in must say what goes in; interface.out must say what comes out; judge.what must say what makes an output right; judge.run must be the command that runs the judge; judge.cases must hold a good and a bad case; judge.cases.good and .bad must differ; boundary.run must be the command that checks the lane; boundary must hold an inLane and an outOfLane sample; boundary.inLane and .outOfLane must differ; boundary.escalate must name who out-of-lane input goes to; health.run must be the command that reports health; tombstone must have an apply and a restore command; provenance.repo must be owner/name; provenance.by must say who made it; provenance.born must be a date (YYYY-MM-DD)",
+    "verify: the judge did not run on the good case; the judge did not run on the bad case",
+    "prune: the health hook did not run; the tombstone was not tried",
+    "boundary: the lane check did not run on the in-lane sample; the lane check did not run on the out-of-lane sample"
+   ],
+   "oid": "d3c5c5b5661f4ddb07381f59ce348d55abd4ba64",
+   "reused": false,
+   "checkedAt": "2026-12-03T05:32:06.499Z",
+   "why": "not checked before"
+  },
+  {
    "name": "break-it",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
@@ -316,9 +336,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "35054e5c6d6ac4729e3e0bd2617055e3065f035c",
+   "oid": "e8d6c2118b86aad182dea5d63bce9ff29dd39d40",
    "reused": false,
-   "checkedAt": "2026-12-02T05:31:31.812Z",
+   "checkedAt": "2026-12-03T05:32:09.855Z",
    "why": "its HEAD moved"
   },
   {
@@ -550,9 +570,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9090bf1d8ec60c9196b28ea1955e264c89c6398d",
-   "reused": false,
-   "checkedAt": "2026-12-02T05:31:33.072Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-02T05:31:33.072Z"
   },
   {
    "name": "one-way-seam",
@@ -639,18 +658,19 @@
   "on": true,
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
-  "checked": 44,
-  "hits": 42,
+  "checked": 45,
+  "hits": 43,
   "misses": 2,
-  "hitRate": 95.5,
+  "hitRate": 95.6,
   "why": {
-   "same HEAD, same checker, under 7 days old": 42,
-   "its HEAD moved": 2
+   "not checked before": 1,
+   "same HEAD, same checker, under 7 days old": 43,
+   "its HEAD moved": 1
   }
  },
  "took": {
-  "listingMs": 170356,
-  "checkingMs": 5998,
-  "totalMs": 176354
+  "listingMs": 154536,
+  "checkingMs": 4142,
+  "totalMs": 158678
  }
 }
