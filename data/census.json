@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:32:09.869Z",
+ "generated": "2026-12-04T05:25:10.905Z",
  "scanned": 1804,
  "archived": 135,
  "live": 1669,
@@ -296,9 +296,8 @@
     "boundary: the lane check did not run on the in-lane sample; the lane check did not run on the out-of-lane sample"
    ],
    "oid": "d3c5c5b5661f4ddb07381f59ce348d55abd4ba64",
-   "reused": false,
-   "checkedAt": "2026-12-03T05:32:06.499Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-03T05:32:06.499Z"
   },
   {
    "name": "break-it",
@@ -336,9 +335,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "e8d6c2118b86aad182dea5d63bce9ff29dd39d40",
+   "oid": "2a0bc4c08e7a8cbb884d957cdb111f5e6763e522",
    "reused": false,
-   "checkedAt": "2026-12-03T05:32:09.855Z",
+   "checkedAt": "2026-12-04T05:25:10.898Z",
    "why": "its HEAD moved"
   },
   {
@@ -659,18 +658,17 @@
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
   "checked": 45,
-  "hits": 43,
-  "misses": 2,
-  "hitRate": 95.6,
+  "hits": 44,
+  "misses": 1,
+  "hitRate": 97.8,
   "why": {
-   "not checked before": 1,
-   "same HEAD, same checker, under 7 days old": 43,
+   "same HEAD, same checker, under 7 days old": 44,
    "its HEAD moved": 1
   }
  },
  "took": {
-  "listingMs": 154536,
-  "checkingMs": 4142,
-  "totalMs": 158678
+  "listingMs": 145998,
+  "checkingMs": 2728,
+  "totalMs": 148726
  }
 }

@@ -49,12 +49,12 @@
    "checkedAt": "2026-11-29T05:23:24.353Z"
   },
   "estate-genome": {
-   "oid": "e8d6c2118b86aad182dea5d63bce9ff29dd39d40",
+   "oid": "2a0bc4c08e7a8cbb884d957cdb111f5e6763e522",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-03T05:32:09.855Z"
+   "checkedAt": "2026-12-04T05:25:10.898Z"
   },
   "falljustice": {
    "oid": "8928626a8f1f5c01321a12036cedad8ccf236022",
