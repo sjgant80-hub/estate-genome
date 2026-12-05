@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:25:10.905Z",
+ "generated": "2026-12-05T05:23:22.487Z",
  "scanned": 1804,
  "archived": 135,
  "live": 1669,
@@ -335,9 +335,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "2a0bc4c08e7a8cbb884d957cdb111f5e6763e522",
+   "oid": "2b269b83eaf0f9f64cf2cc56199986fd82b6fc30",
    "reused": false,
-   "checkedAt": "2026-12-04T05:25:10.898Z",
+   "checkedAt": "2026-12-05T05:23:22.483Z",
    "why": "its HEAD moved"
   },
   {
@@ -667,8 +667,8 @@
   }
  },
  "took": {
-  "listingMs": 145998,
-  "checkingMs": 2728,
-  "totalMs": 148726
+  "listingMs": 135828,
+  "checkingMs": 4865,
+  "totalMs": 140693
  }
 }
