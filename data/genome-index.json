@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:23:22.487Z",
+ "generated": "2026-12-06T05:23:10.296Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -739,6 +739,26 @@
    },
    "judge": {
     "what": "a card file is right only when PixelWhisperer's own reader makes the whole file again from the record it carries and every byte matches (face up); a face that is not the one its record draws stays face down"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "quantum-exposure",
+   "repo": "sjgant80-hub/quantum-exposure",
+   "kind": "repo",
+   "purpose": "Every place the estate's trust rests on cryptography, sorted by what a quantum computer would break: a scanner for code, a probe for every outside host, a map whose rows are hash-chained, and a gate that stops a new RED use at the door. Its claims are registered and sealed before the run.",
+   "lane": {
+    "id": "quantum-exposure-claims",
+    "accepts": "a recorded run of the quantum map: the classifier, the blind test files, the repository and its hosts, the map, the seam, the post-quantum suite and the gate",
+    "refuses": "anything that is not such a run"
+   },
+   "interface": {
+    "in": "{\"v\":\"quantum-exposure-run/1\",\"seal\":\"<sha256 of SEAL.json>\",\"table\":\"…\",\"corpus\":\"…\",\"smallest\":\"…\",\"map\":\"…\",\"seam\":\"…\",\"agility\":\"…\",\"selfgate\":\"…\"}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
