@@ -49,12 +49,12 @@
    "checkedAt": "2026-12-07T05:26:23.263Z"
   },
   "estate-genome": {
-   "oid": "bda8672119a34d7fa04711f7e30c7e1b4cf5407e",
+   "oid": "a171d6850c1084a1ce2671f39e744a9b4f34f409",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-07T05:26:25.909Z"
+   "checkedAt": "2026-12-08T05:25:01.947Z"
   },
   "falljustice": {
    "oid": "8928626a8f1f5c01321a12036cedad8ccf236022",
@@ -73,12 +73,12 @@
    "checkedAt": "2026-12-07T05:26:28.334Z"
   },
   "house-standard": {
-   "oid": "5d970fe04ad651b9f3014952bf4a993da6632b8c",
+   "oid": "a14d54d7a7d04c7cd3f67ffde050863e3b8391b0",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-06T05:22:56.390Z"
+   "checkedAt": "2026-12-08T05:25:03.310Z"
   },
   "kar-alerttriage": {
    "oid": "366a34b301980207a309534a14079dd3233bfefa",
@@ -313,12 +313,12 @@
    "checkedAt": "2026-12-07T05:26:53.422Z"
   },
   "quantum-exposure": {
-   "oid": "486cef0483073c89d9222cc777765253ed3ffb72",
+   "oid": "a175d503bf565ef312add6d3649f3213dac31364",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-06T05:23:04.510Z"
+   "checkedAt": "2026-12-08T05:25:04.789Z"
   },
   "seam-check": {
    "oid": "446d27c14eed7335020b5e965718f0b040f01a37",
@@ -327,6 +327,14 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "checkedAt": "2026-12-07T05:26:54.519Z"
+  },
+  "sovereign-mind": {
+   "oid": "cb6a71c64b00035a1d328070ac584be5c02fc72f",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-08T05:25:08.331Z"
   },
   "the-climb": {
    "oid": "74dece20d26f1b0c7982e99ae0c527fe46a4a12c",

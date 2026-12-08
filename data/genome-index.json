@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:26:56.990Z",
+ "generated": "2026-12-08T05:25:08.341Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -779,6 +779,26 @@
    },
    "judge": {
     "what": "a claimed ownership verdict for a pull request is right when seam-check's own checkOf() gives the same verdict against the same repositories"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "sovereign-mind",
+   "repo": "sjgant80-hub/sovereign-mind",
+   "kind": "repo",
+   "purpose": "Seven instruments that measure whether a mesh of AI models is one mind or just a crowd, each beating a control or kept in red. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "sovereign-mind-claims",
+    "accepts": "the recorded runs of the sealed stages: { 1: stage 1's run, ... }, each made by src/run.mjs from the genesis-seed records",
+    "refuses": "anything that is not a stage's run"
+   },
+   "interface": {
+    "in": "a JSON object { \"1\": <data/run-1.json>, ..., \"5\": <data/run-5.json> }",
+    "out": "verified when every sealed claim passes on the runs; unverified when any fails; refused when a stage has no run"
+   },
+   "judge": {
+    "what": "the runs are verified only when every pre-registered claim of every sealed stage passes on them"
    },
    "escalate": "kar",
    "verdict": "cell"
