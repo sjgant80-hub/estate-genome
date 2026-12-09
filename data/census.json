@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-08T05:25:08.341Z",
- "scanned": 1806,
+ "generated": "2026-12-09T05:28:30.017Z",
+ "scanned": 1809,
  "archived": 135,
- "live": 1671,
- "declared": 47,
- "describes": 46,
- "admitted": 46,
+ "live": 1674,
+ "declared": 48,
+ "describes": 47,
+ "admitted": 47,
  "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1624,
+ "genomeLess": 1626,
  "cells": [
   {
    "name": "assertion-store",
@@ -55,6 +55,12 @@
   {
    "name": "genome-fold",
    "lane": "corpus-fold",
+   "describes": true,
+   "verdict": "cell"
+  },
+  {
+   "name": "git-revert-for-ai",
+   "lane": "git-revert-for-ai-claims",
    "describes": true,
    "verdict": "cell"
   },
@@ -324,8 +330,9 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "281d45ad368cef3924266e132ff60f9efd38b2e7",
-   "reused": true,
-   "checkedAt": "2026-12-01T05:32:16.197Z"
+   "reused": false,
+   "checkedAt": "2026-12-09T05:28:21.959Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "consumer-rights-cell",
@@ -347,9 +354,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "a171d6850c1084a1ce2671f39e744a9b4f34f409",
+   "oid": "ce82c02366c851f8efd87de222895b496b0d6e84",
    "reused": false,
-   "checkedAt": "2026-12-08T05:25:01.947Z",
+   "checkedAt": "2026-12-09T05:28:24.973Z",
    "why": "its HEAD moved"
   },
   {
@@ -369,13 +376,21 @@
    "checkedAt": "2026-12-07T05:26:28.334Z"
   },
   {
+   "name": "git-revert-for-ai",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "oid": "19e3d00db47acc025f234d1a737c8a72576755f7",
+   "reused": false,
+   "checkedAt": "2026-12-09T05:28:26.316Z",
+   "why": "not checked before"
+  },
+  {
    "name": "house-standard",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "a14d54d7a7d04c7cd3f67ffde050863e3b8391b0",
-   "reused": false,
-   "checkedAt": "2026-12-08T05:25:03.310Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-08T05:25:03.310Z"
   },
   {
    "name": "kar-alerttriage",
@@ -566,16 +581,18 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "f1082ffa3d6278f90af60857a12cbbd70c5c24fd",
-   "reused": true,
-   "checkedAt": "2026-12-01T05:32:20.158Z"
+   "reused": false,
+   "checkedAt": "2026-12-09T05:28:27.437Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "ministry-constitution",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "1e428ebd4325ea7da52ad7e12a7eb479138726ad",
-   "reused": true,
-   "checkedAt": "2026-12-01T05:32:21.137Z"
+   "reused": false,
+   "checkedAt": "2026-12-09T05:28:28.587Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "ministry-secretary",
@@ -613,9 +630,9 @@
    "name": "quantum-exposure",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "a175d503bf565ef312add6d3649f3213dac31364",
+   "oid": "ae38abce96c48472928937f798a1038353e2ea2b",
    "reused": false,
-   "checkedAt": "2026-12-08T05:25:04.789Z",
+   "checkedAt": "2026-12-09T05:28:29.992Z",
    "why": "its HEAD moved"
   },
   {
@@ -631,9 +648,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "cb6a71c64b00035a1d328070ac584be5c02fc72f",
-   "reused": false,
-   "checkedAt": "2026-12-08T05:25:08.331Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-08T05:25:08.331Z"
   },
   {
    "name": "the-climb",
@@ -688,19 +704,20 @@
   "on": true,
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
-  "checked": 47,
-  "hits": 43,
-  "misses": 4,
-  "hitRate": 91.5,
+  "checked": 48,
+  "hits": 42,
+  "misses": 6,
+  "hitRate": 87.5,
   "why": {
-   "same HEAD, same checker, under 7 days old": 43,
-   "its HEAD moved": 3,
+   "same HEAD, same checker, under 7 days old": 42,
+   "the verdict is 7 or more days old": 3,
+   "its HEAD moved": 2,
    "not checked before": 1
   }
  },
  "took": {
-  "listingMs": 169560,
-  "checkingMs": 9647,
-  "totalMs": 179207
+  "listingMs": 128240,
+  "checkingMs": 9851,
+  "totalMs": 138091
  }
 }
