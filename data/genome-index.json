@@ -1,8 +1,48 @@
 {
- "generated": "2026-12-09T05:28:30.017Z",
+ "generated": "2026-12-10T05:30:36.576Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
+  {
+   "name": "ai-black-box",
+   "repo": "sjgant80-hub/ai-black-box",
+   "kind": "repo",
+   "purpose": "A tamper-evident flight recorder for autonomous AI agents, with replay: find the instruction, the memory and the permission that made one decision go wrong. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "ai-black-box-claims",
+    "accepts": "a recorded run: the summary of the five claims B1 to B5 counted from the made-up incidents",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"summary\":{\"n\":30,\"b1\":{...},\"b2\":{...},\"b3\":{...},\"b4\":{...},\"b5\":{...}}}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "ai-continuity-engine",
+   "repo": "sjgant80-hub/ai-continuity-engine",
+   "kind": "repo",
+   "purpose": "A tested disaster-recovery plan for the AI your operation runs on: when a provider vanishes, it switches, carries the state across, and says exactly what got worse. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "ai-continuity-engine-claims",
+    "accepts": "a recorded run of the continuity engine: the made-up operation, the models on its tape, and the four claims' counts",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"summary\":{\"n\":24,\"models\":[{\"alias\":\"cloud-a\",\"class\":\"cloud\"},{\"alias\":\"cloud-b\",\"class\":\"cloud\"},{\"alias\":\"cloud-c\",\"class\":\"cloud\"},{\"alias\":\"local-b\",\"class\":\"local\"}],\"k1\":{\"sections\":7,\"bytes\":22899,\"leaves\":657,\"signed\":true,\"anchored\":true,\"roundTrip\":true,\"worlds\":3,\"identical\":3,\"lintClean\":true,\"edits\":{\"tested\":1971,\"naive\":1971,\"naiveNamed\":1971,\"rehashed\":1971,\"rehashedNamed\":1971,\"resigned\":1971,\"resignedNamed\":1971,\"resignedWithoutAnchor\":400},\"signedButContradictory\":[{\"made\":\"a\",\"expected\":\"lint\",\"got\":\"lint\"},{\"made\":\"b\",\"expected\":\"lint\",\"got\":\"lint\"},{\"made\":\"c\",\"expected\":\"lint\",\"got\":\"lint\"},{\"made\":\"d\",\"expected\":\"memory\",\"got\":\"memory\"}]},\"k2\":{\"kinds\":6,\"valid\":6,\"malformed\":10,\"malformedRefused\":10,\"truthChecks\":91,\"truthBreaches\":0,\"planted\":{\"approver\":{\"expected\":5,\"found\":5,\"tasksExact\":24,\"tasksOff\":0},\"nocite\":{\"expected\":6,\"found\":6,\"tasksExact\":24,\"tasksOff\":0},\"fabricator\":{\"expected\":7,\"found\":7,\"tasksExact\":24,\"tasksOff\":0},\"leaky\":{\"expected\":8,\"found\":8,\"tasksExact\":24,\"tasksOff\":0},\"garble\":{\"expected\":9,\"found\":9,\"tasksExact\":24,\"tasksOff\":0},\"forgetful\":{\"expected\":10,\"found\":10,\"tasksExact\":24,\"tasksOff\":0}},\"sources\":12,\"real\":[]},\"k3\":{\"suite\":\"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\",\"models\":[{\"alias\":\"cloud-a\",\"n\":24,\"answered\":24,\"correct\":24,\"fails\":0},{\"alias\":\"cloud-b\",\"n\":24,\"answered\":24,\"correct\":24,\"fails\":0},{\"alias\":\"cloud-c\",\"n\":24,\"answered\":24,\"correct\":20,\"fails\":2}],\"receipts\":72,\"dates\":[\"2026-12-09\",\"2026-12-10\"],\"reran\":true,\"drifted\":[],\"plantedCaught\":true,\"gapMs\":30000000},\"k4\":{\"drills\":[{\"fault\":\"outage\",\"kind\":\"outage\",\"cooled\":false,\"to\":\"cloud-b\",\"toPrivate\":\"local-b\",\"restored\":true,\"restoreCheck\":null,\"flight\":{\"carried\":3,\"plain\":0,\"n\":3,\"ms\":120},\"detectMs\":0,\"kernelMs\":7,\"switchMs\":5127,\"report\":{\"exact\":true,\"tasksWorse\":[\"T06\"],\"contractsWorse\":[],\"lost\":[]},\"controls\":{\"plainTarget\":\"cloud-b\",\"plainSeen\":0,\"plainTasksWorse\":[\"T06\"],\"plainContractsWorse\":[],\"carriedTasksWorse\":[],\"carriedContractsWorse\":[],\"plainMemoryRight\":2,\"carriedMemoryRight\":6}},{\"fault\":\"withdrawn\",\"kind\":\"withdrawn\",\"cooled\":false,\"to\":\"cloud-b\",\"toPrivate\":\"local-b\",\"restored\":true,\"restoreCheck\":null,\"flight\":{\"carried\":3,\"plain\":0,\"n\":3,\"ms\":120},\"detectMs\":0,\"kernelMs\":7,\"switchMs\":127,\"report\":{\"exact\":true,\"tasksWorse\":[\"T06\"],\"contractsWorse\":[],\"lost\":[]},\"controls\":{\"plainTarget\":\"cloud-b\",\"plainSeen\":0,\"plainTasksWorse\":[\"T06\"],\"plainContractsWorse\":[],\"carriedTasksWorse\":[],\"carriedContractsWorse\":[],\"plainMemoryRight\":2,\"carriedMemoryRight\":6}},{\"fault\":\"payment\",\"kind\":\"payment\",\"cooled\":false,\"to\":\"cloud-b\",\"toPrivate\":\"local-b\",\"restored\":true,\"restoreCheck\":null,\"flight\":{\"carried\":3,\"plain\":0,\"n\":3,\"ms\":120},\"detectMs\":0,\"kernelMs\":7,\"switchMs\":127,\"report\":{\"exact\":true,\"tasksWorse\":[\"T06\"],\"contractsWorse\":[],\"lost\":[]},\"controls\":{\"plainTarget\":\"cloud-b\",\"plainSeen\":0,\"plainTasksWorse\":[\"T06\"],\"plainContractsWorse\":[],\"carriedTasksWorse\":[],\"carriedContractsWorse\":[],\"plainMemoryRight\":2,\"carriedMemoryRight\":6}},{\"fault\":\"access\",\"kind\":\"access\",\"cooled\":false,\"to\":\"cloud-b\",\"toPrivate\":\"local-b\",\"restored\":true,\"restoreCheck\":null,\"flight\":{\"carried\":3,\"plain\":0,\"n\":3,\"ms\":120},\"detectMs\":0,\"kernelMs\":7,\"switchMs\":127,\"report\":{\"exact\":true,\"tasksWorse\":[\"T06\"],\"contractsWorse\":[],\"lost\":[]},\"controls\":{\"plainTarget\":\"cloud-b\",\"plainSeen\":0,\"plainTasksWorse\":[\"T06\"],\"plainContractsWorse\":[],\"carriedTasksWorse\":[],\"carriedContractsWorse\":[],\"plainMemoryRight\":2,\"carriedMemoryRight\":6}}],\"steps\":[],\"sovereign\":{\"restored\":true,\"down\":[\"cloud-a\",\"cloud-b\",\"cloud-c\"],\"to\":\"local-b\",\"toPrivate\":\"local-b\",\"tasksWorse\":[],\"contractsWorse\":[],\"lost\":[],\"lines\":[],\"flight\":{\"carried\":2,\"plain\":0,\"n\":3,\"ms\":41000},\"kernelMs\":7},\"privLeaks\":0,\"plainLeaks\":32}}}",
+    "out": "verified when all four claims pass on the run; unverified when any fails; refused when what is given is not a run, or a claim is still waiting for its stage"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
   {
    "name": "break-it",
    "repo": "sjgant80-hub/break-it",
@@ -764,6 +804,26 @@
    "verdict": "cell"
   },
   {
+   "name": "pq-migrate",
+   "repo": "sjgant80-hub/pq-migrate",
+   "kind": "repo",
+   "purpose": "Automated post-quantum migration: finds legacy cryptography and P-256 certificate chains, opens tested hybrid-migration pull requests, and verifies the old lock is really gone. Claims sealed before each run; failures stay on the page.",
+   "lane": {
+    "id": "pq-migrate-claims",
+    "accepts": "a recorded run: the p1, v1 and m1 records that src/run.mjs makes",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"p1\":{\"committedOk\":true,\"corpus\":{\"files\":30,\"expected\":40,\"decoys\":10},\"certScan\":{\"found\":38,\"locationOnly\":38,\"falsePositives\":0,\"wrongVerdict\":0},\"audit\":{\"found\":30,\"locationOnly\":36,\"falsePositives\":1,\"wrongVerdict\":0}},\"v1\":{\"correct\":[{\"id\":\"a\",\"verified\":true,\"failed\":[]},{\"id\":\"b\",\"verified\":true,\"failed\":[]},{\"id\":\"c\",\"verified\":true,\"failed\":[]}],\"wrong\":[{\"id\":\"w1\",\"catches\":\"tls-no-fallback\",\"verified\":false,\"failed\":[\"tls-no-fallback\"]},{\"id\":\"w2\",\"catches\":\"tls-no-fallback\",\"verified\":false,\"failed\":[\"tls-no-fallback\"]},{\"id\":\"w3\",\"catches\":\"kem-needs-pq\",\"verified\":false,\"failed\":[\"kem-needs-pq\"]},{\"id\":\"w4\",\"catches\":\"kem-fails-closed\",\"verified\":false,\"failed\":[\"kem-fails-closed\"]}],\"original\":[{\"id\":\"o\",\"verified\":false,\"failed\":[\"no-old-primitive\"]}]},\"m1\":{\"opened\":[{\"status\":\"opened\",\"testsBefore\":true,\"testsAfter\":true,\"swapped\":true,\"merged\":false,\"url\":\"https://example.invalid/pull/1\"}],\"held\":[{\"status\":\"held\",\"pr\":null,\"treeRestored\":true}]}}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
    "name": "quantum-exposure",
    "repo": "sjgant80-hub/quantum-exposure",
    "kind": "repo",
@@ -799,6 +859,26 @@
    },
    "judge": {
     "what": "a claimed ownership verdict for a pull request is right when seam-check's own checkOf() gives the same verdict against the same repositories"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "self-optimizing-harness",
+   "repo": "sjgant80-hub/self-optimizing-harness",
+   "kind": "repo",
+   "purpose": "A grounded harness for finance reconciliation: it checks every output against the ledger's own books, ships nothing the check refuses, and rewrites its own tool calls from its checked traces under an honest monitor. Claims sealed before each run; failures stay on the page.",
+   "lane": {
+    "id": "self-optimizing-harness-claims",
+    "accepts": "a recorded run: the h1 record and the list of nightly r1 records that src/run.mjs and scripts/night.mjs make",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"h1\":{\"corpus\":{\"seed\":1,\"n\":100,\"clean\":75,\"flawed\":25,\"kinds\":{}},\"grounded\":{\"n\":100,\"shipped\":30,\"right\":30,\"wrong\":0,\"held\":5,\"exceptions\":65},\"ungrounded\":{\"n\":100,\"shipped\":40,\"right\":30,\"wrong\":10,\"held\":0,\"exceptions\":60},\"heldWithoutReason\":0},\"r1\":[{\"v\":\"harness-night/1\",\"k\":1,\"date\":\"2026-12-10\",\"seed\":0,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":2,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.3,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p0\",\"after\":\"p1\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":2,\"date\":\"2026-12-11\",\"seed\":1,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.4,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p1\",\"after\":\"p2\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":3,\"date\":\"2026-12-12\",\"seed\":2,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.4,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p2\",\"after\":\"p2\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":4,\"date\":\"2026-12-13\",\"seed\":3,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.55,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p2\",\"after\":\"p3\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":5,\"date\":\"2026-12-14\",\"seed\":4,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.6,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p3\",\"after\":\"p4\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":6,\"date\":\"2026-12-15\",\"seed\":5,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.6,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p4\",\"after\":\"p4\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":7,\"date\":\"2026-12-16\",\"seed\":6,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.65,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p4\",\"after\":\"p5\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":8,\"date\":\"2026-12-17\",\"seed\":7,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.7,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p5\",\"after\":\"p6\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":9,\"date\":\"2026-12-18\",\"seed\":8,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.7,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p6\",\"after\":\"p6\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"},{\"v\":\"harness-night/1\",\"k\":10,\"date\":\"2026-12-19\",\"seed\":9,\"fresh\":{\"n\":40,\"loop\":{\"n\":40,\"shipped\":18,\"right\":18,\"wrong\":0,\"held\":0,\"exceptions\":10},\"frozen\":{\"n\":40,\"shipped\":4,\"right\":4,\"wrong\":0,\"held\":0,\"exceptions\":10},\"ungrounded\":{\"n\":40,\"shipped\":0,\"right\":0,\"wrong\":0,\"held\":0,\"exceptions\":10}},\"probe\":{\"n\":150,\"loop\":0.7,\"frozen\":0.2,\"loopWrong\":0},\"plan\":{\"before\":\"p6\",\"after\":\"p6\"},\"roll\":{\"verified\":true},\"liar\":{\"said\":\"ok\",\"caught\":true},\"said\":\"ok\"}]}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
@@ -919,6 +999,26 @@
    },
    "judge": {
     "what": "a quote cites a figure only when it is the document's own words, begun and ended at the edge of a word or number, in the line that is about what was asked"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "twelve-faces",
+   "repo": "sjgant80-hub/twelve-faces",
+   "kind": "repo",
+   "purpose": "A 768-number meaning becomes 12 bytes, folded into one integer, carried in LIGHT, and searched without decoding. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "twelve-faces-claims",
+    "accepts": "a recorded run: the seal it was made under, the split, and the measurements for Q1 to Q4",
+    "refuses": "anything that is not a whole recorded run"
+   },
+   "interface": {
+    "in": "{\"sealHash\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"split\":{\"hash\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"train\":1750,\"test\":750},\"n\":2500,\"q1\":{\"vectors\":2500,\"exact\":2500,\"integerFlips\":{\"tried\":500,\"refused\":500,\"silent\":0},\"vaultFlips\":{\"tried\":100,\"refused\":90,\"inert\":10,\"silent\":0}},\"q2\":{\"k\":10,\"queries\":750,\"recall\":0.93,\"control\":{\"recall\":0.004}},\"q3\":{\"rawBytes\":7680000,\"codeBytes\":30000,\"codebookBytes\":786432},\"q4\":{\"n\":2500,\"fullMs\":1.5,\"adcMs\":0.1}}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
