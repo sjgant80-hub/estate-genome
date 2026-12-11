@@ -5074,6 +5074,329 @@
    "repo": "witness-kit",
    "verdict": "cell",
    "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "ai-black-box",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "ai-continuity-engine",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "assertion-store",
+   "verdict": "part",
+   "failing": [
+    "describe",
+    "verify",
+    "prune",
+    "boundary"
+   ]
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "break-it",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "browser-swarm",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "consumer-rights-cell",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "docdecdemo",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "estate-genome",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "falljustice",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "genome-fold",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "git-revert-for-ai",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "house-standard",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-alerttriage",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-benfordgap",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-citelock",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-conform",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-consentdecay",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-driftscore",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-fairshare",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-glyphguard",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-irhelper",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-isolationgate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-quorumfloor",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-quorumgate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-quorumveil",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-redactseal",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-scopeguard",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-spendwall",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-tally",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "kar-veil",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "key-bridge",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "konomi-ablate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "konomi-clean",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "konomi-export",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "konomi-regress",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "ministry-chamber",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "ministry-constitution",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "ministry-secretary",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "one-way-seam",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "openkonomi",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "pixelwhisperer",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "pq-migrate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "quantum-exposure",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "seam-check",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "self-optimizing-harness",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "sovereign-mind",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "the-climb",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "the-crystal",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "the-distillation",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "the-seed",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "the-verifier-set",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "twelve-faces",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2026-12-11",
+   "repo": "witness-kit",
+   "verdict": "cell",
+   "failing": []
   }
  ]
 }
