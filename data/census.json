@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-11T05:28:43.328Z",
- "scanned": 1815,
+ "generated": "2026-12-12T05:27:12.908Z",
+ "scanned": 1816,
  "archived": 135,
- "live": 1680,
+ "live": 1681,
  "declared": 53,
  "describes": 52,
  "admitted": 52,
  "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1627,
+ "genomeLess": 1628,
  "cells": [
   {
    "name": "ai-black-box",
@@ -399,9 +399,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "c08e7763a8e1c569e6b3d1770836f95387c50388",
+   "oid": "e9d28786d55b1eabbfe85579625c7325010400d4",
    "reused": false,
-   "checkedAt": "2026-12-11T05:28:40.736Z",
+   "checkedAt": "2026-12-12T05:27:11.377Z",
    "why": "its HEAD moved"
   },
   {
@@ -696,9 +696,9 @@
    "name": "self-optimizing-harness",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "99f1c5df17e0caeeef82c6fe3ad307dee457a4ad",
+   "oid": "1fc3ec0e46612c31fc14027b9e56c0b79323591b",
    "reused": false,
-   "checkedAt": "2026-12-11T05:28:42.027Z",
+   "checkedAt": "2026-12-12T05:27:12.902Z",
    "why": "its HEAD moved"
   },
   {
@@ -754,9 +754,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9297c1ace38b47921c7081d61783002dcc43f471",
-   "reused": false,
-   "checkedAt": "2026-12-11T05:28:43.324Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-11T05:28:43.324Z"
   },
   {
    "name": "witness-kit",
@@ -772,17 +771,17 @@
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
   "checked": 53,
-  "hits": 50,
-  "misses": 3,
-  "hitRate": 94.3,
+  "hits": 51,
+  "misses": 2,
+  "hitRate": 96.2,
   "why": {
-   "same HEAD, same checker, under 7 days old": 50,
-   "its HEAD moved": 3
+   "same HEAD, same checker, under 7 days old": 51,
+   "its HEAD moved": 2
   }
  },
  "took": {
-  "listingMs": 139924,
-  "checkingMs": 5970,
-  "totalMs": 145894
+  "listingMs": 148772,
+  "checkingMs": 4612,
+  "totalMs": 153384
  }
 }
