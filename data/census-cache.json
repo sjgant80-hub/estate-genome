@@ -65,12 +65,12 @@
    "checkedAt": "2026-12-10T05:29:39.349Z"
   },
   "estate-genome": {
-   "oid": "e9d28786d55b1eabbfe85579625c7325010400d4",
+   "oid": "84ec8efa3a68f36c6b96b1930ca926d79310de83",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-12T05:27:11.377Z"
+   "checkedAt": "2026-12-13T05:26:18.391Z"
   },
   "falljustice": {
    "oid": "32c5f19b9e998de4cd0bd23661fdcee80db63398",
@@ -160,6 +160,14 @@
    "reasons": [],
    "checkedAt": "2026-12-10T05:29:53.846Z"
   },
+  "kar-femto-swarm": {
+   "oid": "be111327352b4a36e19c2dd8105f3fc8b5a20b5e",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-13T05:26:19.296Z"
+  },
   "kar-glyphguard": {
    "oid": "38adb105233eb71f63deaf6ec25f2016a1b96351",
    "checker": "80cc6eb9613df6f5",
@@ -183,6 +191,14 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "checkedAt": "2026-12-10T05:29:57.262Z"
+  },
+  "kar-light-context": {
+   "oid": "5d10ad75e7d5c1959724a5eccd001ada1282c422",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-13T05:26:20.206Z"
   },
   "kar-quorumfloor": {
    "oid": "c5bb69e1734d09734d17a491330d16df722fdabc",
@@ -361,12 +377,12 @@
    "checkedAt": "2026-12-10T05:30:22.468Z"
   },
   "self-optimizing-harness": {
-   "oid": "1fc3ec0e46612c31fc14027b9e56c0b79323591b",
+   "oid": "e8a694080474bc5bdd8c44a8eefe79872b6126e0",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-12T05:27:12.902Z"
+   "checkedAt": "2026-12-13T05:26:21.139Z"
   },
   "sovereign-mind": {
    "oid": "90fa958c3be41d29c500babc86853f1ccc571a32",

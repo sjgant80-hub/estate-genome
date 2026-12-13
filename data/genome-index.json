@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:27:12.908Z",
+ "generated": "2026-12-13T05:26:21.146Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -364,6 +364,26 @@
    "verdict": "cell"
   },
   {
+   "name": "kar-femto-swarm",
+   "repo": "sjgant80-hub/kar-femto-swarm",
+   "kind": "repo",
+   "purpose": "A shared journal where small agents write their take on the night's idea, one line each, tagged by day. It shows where agents from different days answered the same idea. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "kar-femto-swarm-claims",
+    "accepts": "a recorded run: how many seeded journals were planned, and a record for each (the entries written and five checks)",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"planned\":1,\"records\":[{\"seed\":1,\"entries\":200,\"appendOnly\":true,\"chainOk\":true,\"tamperCaught\":true,\"noFalseCase\":true,\"noMissedCase\":true,\"repeat\":true}]}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
    "name": "kar-glyphguard",
    "repo": "sjgant80-hub/kar-glyphguard",
    "kind": "tool",
@@ -419,6 +439,26 @@
    },
    "judge": {
     "what": "a claimed decision is right when IsolationGate's own propose makes the same call: release only when no difference, reverse difference or overlap with any earlier release isolates fewer than k"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "kar-light-context",
+   "repo": "sjgant80-hub/kar-light-context",
+   "kind": "repo",
+   "purpose": "Paste any text; every word the public LIGHT dictionary already holds shows up in the margin with the line LIGHT stores it in. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "kar-light-context-claims",
+    "accepts": "a recorded run: how many documents were planned, and a record for each (words read, words marked, and four checks)",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"planned\":1,\"records\":[{\"doc\":\"a.txt\",\"tokens\":40,\"marked\":9,\"distinct\":7,\"inDict\":true,\"echoOk\":true,\"roundTrip\":true,\"repeat\":true}]}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"

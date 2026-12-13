@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T05:27:12.908Z",
- "scanned": 1816,
+ "generated": "2026-12-13T05:26:21.146Z",
+ "scanned": 1818,
  "archived": 135,
- "live": 1681,
- "declared": 53,
- "describes": 52,
- "admitted": 52,
+ "live": 1683,
+ "declared": 55,
+ "describes": 54,
+ "admitted": 54,
  "notAdmitted": 1,
  "unchecked": 0,
  "genomeLess": 1628,
@@ -125,6 +125,12 @@
    "verdict": "cell"
   },
   {
+   "name": "kar-femto-swarm",
+   "lane": "kar-femto-swarm-claims",
+   "describes": true,
+   "verdict": "cell"
+  },
+  {
    "name": "kar-glyphguard",
    "lane": "glyph-report-check",
    "describes": true,
@@ -139,6 +145,12 @@
   {
    "name": "kar-isolationgate",
    "lane": "aggregate-release",
+   "describes": true,
+   "verdict": "cell"
+  },
+  {
+   "name": "kar-light-context",
+   "lane": "kar-light-context-claims",
    "describes": true,
    "verdict": "cell"
   },
@@ -399,9 +411,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "e9d28786d55b1eabbfe85579625c7325010400d4",
+   "oid": "84ec8efa3a68f36c6b96b1930ca926d79310de83",
    "reused": false,
-   "checkedAt": "2026-12-12T05:27:11.377Z",
+   "checkedAt": "2026-12-13T05:26:18.391Z",
    "why": "its HEAD moved"
   },
   {
@@ -493,6 +505,15 @@
    "checkedAt": "2026-12-10T05:29:53.846Z"
   },
   {
+   "name": "kar-femto-swarm",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "oid": "be111327352b4a36e19c2dd8105f3fc8b5a20b5e",
+   "reused": false,
+   "checkedAt": "2026-12-13T05:26:19.296Z",
+   "why": "not checked before"
+  },
+  {
    "name": "kar-glyphguard",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
@@ -515,6 +536,15 @@
    "oid": "537778c7dee7f515a7f61c49211502fa56edf6e8",
    "reused": true,
    "checkedAt": "2026-12-10T05:29:57.262Z"
+  },
+  {
+   "name": "kar-light-context",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "oid": "5d10ad75e7d5c1959724a5eccd001ada1282c422",
+   "reused": false,
+   "checkedAt": "2026-12-13T05:26:20.206Z",
+   "why": "not checked before"
   },
   {
    "name": "kar-quorumfloor",
@@ -696,9 +726,9 @@
    "name": "self-optimizing-harness",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "1fc3ec0e46612c31fc14027b9e56c0b79323591b",
+   "oid": "e8a694080474bc5bdd8c44a8eefe79872b6126e0",
    "reused": false,
-   "checkedAt": "2026-12-12T05:27:12.902Z",
+   "checkedAt": "2026-12-13T05:26:21.139Z",
    "why": "its HEAD moved"
   },
   {
@@ -770,18 +800,19 @@
   "on": true,
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
-  "checked": 53,
+  "checked": 55,
   "hits": 51,
-  "misses": 2,
-  "hitRate": 96.2,
+  "misses": 4,
+  "hitRate": 92.7,
   "why": {
    "same HEAD, same checker, under 7 days old": 51,
-   "its HEAD moved": 2
+   "its HEAD moved": 2,
+   "not checked before": 2
   }
  },
  "took": {
-  "listingMs": 148772,
-  "checkingMs": 4612,
-  "totalMs": 153384
+  "listingMs": 128395,
+  "checkingMs": 5297,
+  "totalMs": 133692
  }
 }
