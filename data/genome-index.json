@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:26:21.146Z",
+ "generated": "2026-12-14T05:29:57.146Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -454,7 +454,7 @@
     "refuses": "anything that is not a run"
    },
    "interface": {
-    "in": "{\"planned\":1,\"records\":[{\"doc\":\"a.txt\",\"tokens\":40,\"marked\":9,\"distinct\":7,\"inDict\":true,\"echoOk\":true,\"roundTrip\":true,\"repeat\":true}]}",
+    "in": "{\"planned\":1,\"records\":[{\"doc\":\"a.txt\",\"tokens\":40,\"marked\":9,\"distinct\":7,\"inDict\":true,\"echoOk\":true,\"roundTrip\":true,\"repeat\":true,\"meant\":4,\"meansOk\":true}]}",
     "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
    },
    "judge": {

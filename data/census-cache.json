@@ -4,20 +4,20 @@
  "maxAgeDays": 7,
  "entries": {
   "ai-black-box": {
-   "oid": "ec25d86dacc74990069c02e0a9281bfec804c9df",
+   "oid": "d1a568eb9682fa2f235a14724f0ff6b0d2098c41",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:31.665Z"
+   "checkedAt": "2026-12-14T05:29:42.620Z"
   },
   "ai-continuity-engine": {
-   "oid": "ae78c8146f41c0056cf6a72bc27c7ef1e15ae7ea",
+   "oid": "dceba735ed7a1f6b9861f33a62e6086e6535e500",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:32.831Z"
+   "checkedAt": "2026-12-14T05:29:44.126Z"
   },
   "assertion-store": {
    "oid": "9de2c4b1f0efefde13dd157f56f8289b11e1dedf",
@@ -38,7 +38,7 @@
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-07T05:26:18.705Z"
+   "checkedAt": "2026-12-14T05:29:46.013Z"
   },
   "browser-swarm": {
    "oid": "0a5a6dc3a704117774753560bc6d943989d36c2b",
@@ -65,12 +65,12 @@
    "checkedAt": "2026-12-10T05:29:39.349Z"
   },
   "estate-genome": {
-   "oid": "84ec8efa3a68f36c6b96b1930ca926d79310de83",
+   "oid": "8c2bca0c5e1460095d6efa9748daeaf163a97aea",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-13T05:26:18.391Z"
+   "checkedAt": "2026-12-14T05:29:49.527Z"
   },
   "falljustice": {
    "oid": "32c5f19b9e998de4cd0bd23661fdcee80db63398",
@@ -86,7 +86,7 @@
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-07T05:26:28.334Z"
+   "checkedAt": "2026-12-14T05:29:51.027Z"
   },
   "git-revert-for-ai": {
    "oid": "b31d3c7ae9fb0930c193336a137dfeaa0d71657e",
@@ -161,12 +161,12 @@
    "checkedAt": "2026-12-10T05:29:53.846Z"
   },
   "kar-femto-swarm": {
-   "oid": "be111327352b4a36e19c2dd8105f3fc8b5a20b5e",
+   "oid": "440abfdf2c3b41bff6bff29e2671b040c34539be",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-13T05:26:19.296Z"
+   "checkedAt": "2026-12-14T05:29:52.577Z"
   },
   "kar-glyphguard": {
    "oid": "38adb105233eb71f63deaf6ec25f2016a1b96351",
@@ -193,12 +193,12 @@
    "checkedAt": "2026-12-10T05:29:57.262Z"
   },
   "kar-light-context": {
-   "oid": "5d10ad75e7d5c1959724a5eccd001ada1282c422",
+   "oid": "b7d6309732257c99f2286c56a4e2b6cb5184ddb5",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-13T05:26:20.206Z"
+   "checkedAt": "2026-12-14T05:29:54.232Z"
   },
   "kar-quorumfloor": {
    "oid": "c5bb69e1734d09734d17a491330d16df722fdabc",
@@ -262,7 +262,7 @@
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-07T05:26:42.874Z"
+   "checkedAt": "2026-12-14T05:29:55.587Z"
   },
   "key-bridge": {
    "oid": "dff835d029888c78df9c73dfd98e81af809a9cc1",
@@ -377,12 +377,12 @@
    "checkedAt": "2026-12-10T05:30:22.468Z"
   },
   "self-optimizing-harness": {
-   "oid": "e8a694080474bc5bdd8c44a8eefe79872b6126e0",
+   "oid": "802ba497cff6e30672a4f3d69866cd6136e288fd",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-13T05:26:21.139Z"
+   "checkedAt": "2026-12-14T05:29:57.142Z"
   },
   "sovereign-mind": {
    "oid": "90fa958c3be41d29c500babc86853f1ccc571a32",
