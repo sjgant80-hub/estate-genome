@@ -12,12 +12,12 @@
    "checkedAt": "2026-12-15T05:29:24.558Z"
   },
   "ai-black-box": {
-   "oid": "2e12a23bbb105f5b5e02c35f8b8c94b3b7d2e0f4",
+   "oid": "3061003d72de58eb745dbacb94019306b97c12e1",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-15T05:29:25.719Z"
+   "checkedAt": "2026-12-16T05:23:21.701Z"
   },
   "ai-continuity-engine": {
    "oid": "bda76c0016176f93c01fc78a5165123807eb8efc",
@@ -44,7 +44,7 @@
    "checkedAt": "2026-12-15T05:29:29.405Z"
   },
   "assertion-store": {
-   "oid": "9de2c4b1f0efefde13dd157f56f8289b11e1dedf",
+   "oid": "8271d9e9ee26103cbed457428a686c6c9808047b",
    "checker": "80cc6eb9613df6f5",
    "verdict": "part",
    "line": "NOT ADMITTED: a part (0 of 4: describe no, verify no, prune no, boundary no)",
@@ -54,7 +54,7 @@
     "prune: the health hook did not run; the tombstone was not tried",
     "boundary: the lane check did not run on the in-lane sample; the lane check did not run on the out-of-lane sample"
    ],
-   "checkedAt": "2026-12-10T05:29:33.669Z"
+   "checkedAt": "2026-12-16T05:23:22.523Z"
   },
   "break-it": {
    "oid": "840e2ea311faec3cb817371e515c1c220e576f41",
@@ -73,36 +73,36 @@
    "checkedAt": "2026-12-10T05:29:35.212Z"
   },
   "consumer-rights-cell": {
-   "oid": "6623a22e209650463051e03555ca010dad8f330b",
+   "oid": "8ff802f7dea9a6cff57ab72bc9b3722a2048cb38",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:36.363Z"
+   "checkedAt": "2026-12-16T05:23:23.732Z"
   },
   "docdecdemo": {
-   "oid": "db00481dd87b8b19e814a7649a7672ae17a9e04b",
+   "oid": "ceb3ee3423b03a0f8bed8194170956d09d824ceb",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:39.349Z"
+   "checkedAt": "2026-12-16T05:23:26.847Z"
   },
   "estate-genome": {
-   "oid": "497ada225fbf18720a56f67ed32f234d5db209de",
+   "oid": "01360c136c081e5809c3cc43a68ce4d20f4d5a7a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-15T05:29:31.909Z"
+   "checkedAt": "2026-12-16T05:23:29.515Z"
   },
   "falljustice": {
-   "oid": "32c5f19b9e998de4cd0bd23661fdcee80db63398",
+   "oid": "debecc0fa8f359b91a9ed0d809374fc7b87e4349",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:43.154Z"
+   "checkedAt": "2026-12-16T05:23:30.694Z"
   },
   "genome-fold": {
    "oid": "19d4ac4919ea99bbba3ae69d85e69e5b42f3d4f9",
@@ -113,76 +113,76 @@
    "checkedAt": "2026-12-14T05:29:51.027Z"
   },
   "git-revert-for-ai": {
-   "oid": "28498aab62ec583c6197d0018e6985b721fd26dd",
+   "oid": "a50c6457e3ba658f6a7ff86d5df4e59b51184c31",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-15T05:29:33.027Z"
+   "checkedAt": "2026-12-16T05:23:31.847Z"
   },
   "house-standard": {
-   "oid": "f77ad885adcbe7a802f6042c573eed7704d5343b",
+   "oid": "3f17eeb2f0b0cacc8bb15bb4a936cfa24efd89b2",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:45.617Z"
+   "checkedAt": "2026-12-16T05:23:33.179Z"
   },
   "kar-alerttriage": {
-   "oid": "112d7b794622fc21ca64c69c313d29af2a76facf",
+   "oid": "b16924a5d96c26d9d34d8efbd276bd06d00137aa",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:46.785Z"
+   "checkedAt": "2026-12-16T05:23:34.458Z"
   },
   "kar-benfordgap": {
-   "oid": "097ecd96b6a04d2cba5765da3a34e35316badb41",
+   "oid": "9a2e330fa9283836cbbcad4cc34838cc53252425",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:48.131Z"
+   "checkedAt": "2026-12-16T05:23:35.609Z"
   },
   "kar-citelock": {
-   "oid": "b7dc1f468c8daaf4af68c91b5d5b13b4755b7fb8",
+   "oid": "35fc8268249281a3630b89f54580fcf9d2177eb0",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:49.347Z"
+   "checkedAt": "2026-12-16T05:23:36.739Z"
   },
   "kar-conform": {
-   "oid": "e73e656c814d456b44b8e4f55ae4cfa547527685",
+   "oid": "80126d4ded82f862c2f0e3ffe82d6ce35d83b1bf",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:50.451Z"
+   "checkedAt": "2026-12-16T05:23:37.805Z"
   },
   "kar-consentdecay": {
-   "oid": "b213f035fc7ba2f4e34551fc50daac257b136595",
+   "oid": "11f695a8631882c93473593d31cfe6e0332fec42",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:51.679Z"
+   "checkedAt": "2026-12-16T05:23:39.008Z"
   },
   "kar-driftscore": {
-   "oid": "9158bf130bdb24ea7ea0bde796b68297df568faf",
+   "oid": "9bb1fae81947931f8a4d5d9fb88490527a36a265",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:52.793Z"
+   "checkedAt": "2026-12-16T05:23:40.070Z"
   },
   "kar-fairshare": {
-   "oid": "0afeae477063fd3b076a3e10234bff075e6fa547",
+   "oid": "7e5be70d52c4d9cbbd9496cdbbaa97da7f5e9f19",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:53.846Z"
+   "checkedAt": "2026-12-16T05:23:41.127Z"
   },
   "kar-femto-swarm": {
    "oid": "440abfdf2c3b41bff6bff29e2671b040c34539be",
@@ -193,28 +193,28 @@
    "checkedAt": "2026-12-14T05:29:52.577Z"
   },
   "kar-glyphguard": {
-   "oid": "38adb105233eb71f63deaf6ec25f2016a1b96351",
+   "oid": "c792755112cb6a0c60b8ccc86aa1240adf1430d5",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:54.993Z"
+   "checkedAt": "2026-12-16T05:23:42.236Z"
   },
   "kar-irhelper": {
-   "oid": "0c44c4abc5ce15914b4ebe39b22e2d5e5ccbf7ad",
+   "oid": "944b664b7b9c55301056e4f32bc2e7a205e870ed",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:56.188Z"
+   "checkedAt": "2026-12-16T05:23:43.348Z"
   },
   "kar-isolationgate": {
-   "oid": "537778c7dee7f515a7f61c49211502fa56edf6e8",
+   "oid": "ca502e8678e5616609a03cfb0c6d12abbc13139b",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:57.262Z"
+   "checkedAt": "2026-12-16T05:23:44.391Z"
   },
   "kar-light-context": {
    "oid": "b7d6309732257c99f2286c56a4e2b6cb5184ddb5",
@@ -225,44 +225,44 @@
    "checkedAt": "2026-12-14T05:29:54.232Z"
   },
   "kar-quorumfloor": {
-   "oid": "c5bb69e1734d09734d17a491330d16df722fdabc",
+   "oid": "6794e2ea832611b9ae76357e3fceb2c99103d169",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:58.407Z"
+   "checkedAt": "2026-12-16T05:23:45.547Z"
   },
   "kar-quorumgate": {
-   "oid": "aab844d1169677c83c01d4b52cd32902e8652a4b",
+   "oid": "eef77eddd708a95c5c2c8f2fa4f543244cb212b4",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:29:59.443Z"
+   "checkedAt": "2026-12-16T05:23:46.589Z"
   },
   "kar-quorumveil": {
-   "oid": "812e80bd7e8267b3fb27696b4c772eeaf158da0c",
+   "oid": "913bf386eceb6d041113b3f9f7c7b503224a4a22",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:00.599Z"
+   "checkedAt": "2026-12-16T05:23:47.690Z"
   },
   "kar-redactseal": {
-   "oid": "b95f4d07e7be294783f9d70feca8074d751bf34f",
+   "oid": "593d7fd9ec1aa76dd3c6bdf0eb74e02ca1cc9bc2",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:01.788Z"
+   "checkedAt": "2026-12-16T05:23:48.761Z"
   },
   "kar-scopeguard": {
-   "oid": "8ef9ab94193e6d7ccc9d3c9143a4c63c24ae01d3",
+   "oid": "0584149fd81b260710002b6ed44c2b089caa5f03",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:03.063Z"
+   "checkedAt": "2026-12-16T05:23:50.009Z"
   },
   "kar-spendwall": {
    "oid": "75b1b66781f895482ddd8762bfcae2cce93a2f49",
@@ -273,12 +273,12 @@
    "checkedAt": "2026-12-10T05:30:04.170Z"
   },
   "kar-tally": {
-   "oid": "5ed0d7714508c3261478a317114b47488d6e18ba",
+   "oid": "5e14bddf98e650781dc915de98adff3697f4724a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:05.400Z"
+   "checkedAt": "2026-12-16T05:23:51.297Z"
   },
   "kar-veil": {
    "oid": "bf6fdc084c9beed9274b545cdd1acf9246c64dc3",
@@ -289,108 +289,116 @@
    "checkedAt": "2026-12-14T05:29:55.587Z"
   },
   "key-bridge": {
-   "oid": "dff835d029888c78df9c73dfd98e81af809a9cc1",
+   "oid": "a343f3b94ee5b167828a0903d9f9d3e12aecb547",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:06.578Z"
+   "checkedAt": "2026-12-16T05:23:52.427Z"
   },
   "konomi-ablate": {
-   "oid": "14bbace35d44b048e43f2fdc67443fe550556e5c",
+   "oid": "602d3411ebb491b59f98ff3d95fcad7e2528568a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:07.799Z"
+   "checkedAt": "2026-12-16T05:23:53.476Z"
   },
   "konomi-clean": {
-   "oid": "32570a7ac1c365fff50f18a54c157708d8694630",
+   "oid": "ebc2c98d5956231ab66f909a18f1915f49fa5ab8",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:08.930Z"
+   "checkedAt": "2026-12-16T05:23:54.595Z"
   },
   "konomi-export": {
-   "oid": "ce7a4691bcce5a72687bea144428c46d6beb045e",
+   "oid": "d4fbdb37fa666e56c1cb3f7ac155c4b71a787357",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:10.243Z"
+   "checkedAt": "2026-12-16T05:23:56.052Z"
   },
   "konomi-regress": {
-   "oid": "7a6c86a06528118f9847e51e2ce63b6843eecccf",
+   "oid": "a0bbc5d8a391b8e56701ce8acd01b00dc6a2d61b",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:11.445Z"
+   "checkedAt": "2026-12-16T05:23:57.203Z"
+  },
+  "let-there-be-light": {
+   "oid": "1793d4ed66da0effd40dfac9767b4ad7a0693401",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-16T05:23:58.353Z"
   },
   "ministry-chamber": {
-   "oid": "56659d5bda18a8d77ce3344f26570c53f6961d12",
+   "oid": "aca320a73970c1a3aa8bcc4c1288282764e28471",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:12.630Z"
+   "checkedAt": "2026-12-16T05:23:59.477Z"
   },
   "ministry-constitution": {
-   "oid": "b64d08bf2e76e610b0de8159ddfc4ab0e8f6db2f",
+   "oid": "d1fbc4cf52d3470d938bd9db49b5c7fdc2263c2a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:13.804Z"
+   "checkedAt": "2026-12-16T05:24:00.645Z"
   },
   "ministry-secretary": {
-   "oid": "06b1bf9ba9e0a1578b480e8cd5cbde941c9716ac",
+   "oid": "00049624485369cde9ce23e1d69a4160ef9d58c5",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:15.090Z"
+   "checkedAt": "2026-12-16T05:24:01.801Z"
   },
   "node-weld": {
-   "oid": "f639ce2c7f4719f99768c7a75216b5605caeeaa2",
+   "oid": "33b78076f8b37c3c3bae8c201928065ac673a10a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-15T05:29:34.099Z"
+   "checkedAt": "2026-12-16T05:24:02.898Z"
   },
   "one-way-seam": {
-   "oid": "00ccbcbd94d0868792d6926e9b74027cda28dfb0",
+   "oid": "41f3b598af04d6808da46aa2b9971358c0cd7375",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:16.277Z"
+   "checkedAt": "2026-12-16T05:24:03.974Z"
   },
   "openkonomi": {
-   "oid": "670af6e3a72e96790b4037ac79cc09dad639897f",
+   "oid": "dd22e15d89dd61b8b6e57d528907a32a62f4b934",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:17.392Z"
+   "checkedAt": "2026-12-16T05:24:05.018Z"
   },
   "pixelwhisperer": {
-   "oid": "b8dcb6fd3d8ffaa242d796c2d2d6618e82783916",
+   "oid": "0564197291c0f9556732330f206d869bf3142268",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:20.038Z"
+   "checkedAt": "2026-12-16T05:24:07.406Z"
   },
   "pq-migrate": {
-   "oid": "61a926618fe2dafbc207b5d37cbd30b7f5846a4c",
+   "oid": "42550cabd1a6592a878e43e9687786cf14c16518",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:21.346Z"
+   "checkedAt": "2026-12-16T05:24:08.577Z"
   },
   "provable-agent-trust": {
    "oid": "64b8f030af09a381cf6ac389c3673559df60dafc",
@@ -409,68 +417,68 @@
    "checkedAt": "2026-12-09T05:28:29.992Z"
   },
   "seam-check": {
-   "oid": "864c095dfad0a98fd700f58a0793c72fc467d260",
+   "oid": "cde153042f6fb99102d0a7a034a02a1f85fb5f60",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:22.468Z"
+   "checkedAt": "2026-12-16T05:24:09.769Z"
   },
   "self-optimizing-harness": {
-   "oid": "802ba497cff6e30672a4f3d69866cd6136e288fd",
+   "oid": "f5c4d0ca4da2b4e4366851209473dc559f99efa6",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-14T05:29:57.142Z"
+   "checkedAt": "2026-12-16T05:24:10.938Z"
   },
   "sovereign-mind": {
-   "oid": "90fa958c3be41d29c500babc86853f1ccc571a32",
+   "oid": "0a11d25c1279e5ef15f74a1f1c6163879a0d81f3",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:27.868Z"
+   "checkedAt": "2026-12-16T05:24:14.850Z"
   },
   "the-climb": {
-   "oid": "29d00cf7c276cde94aac9025ba0e02279e990eeb",
+   "oid": "f60b9c6bc8bd2e0c3247f3ab04503bbca8e24e6f",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:29.018Z"
+   "checkedAt": "2026-12-16T05:24:16.025Z"
   },
   "the-crystal": {
-   "oid": "4d4c1f485746b38bf83edba496b238946e969f8a",
+   "oid": "f19166082dc3448b38d5464578ddbed23326924c",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:30.372Z"
+   "checkedAt": "2026-12-16T05:24:17.379Z"
   },
   "the-distillation": {
-   "oid": "c395dce981ce7a1af35ccf227ce5f4e904aa5656",
+   "oid": "68378e70ced98285ba17cdb3f440aa4bd41e6976",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:31.683Z"
+   "checkedAt": "2026-12-16T05:24:18.698Z"
   },
   "the-seed": {
-   "oid": "f77722b842d8708dc9323467121d29fbc55f9a82",
+   "oid": "2b0ac0ffc4b9d624a9feee3d2b88dffaa9b149aa",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:32.935Z"
+   "checkedAt": "2026-12-16T05:24:19.879Z"
   },
   "the-verifier-set": {
-   "oid": "b6e5822e84182b9e042ae362410a7cfbbd1495e4",
+   "oid": "0eb7082f0fbd3cb89df33d50eaf895eec142bc3c",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:34.196Z"
+   "checkedAt": "2026-12-16T05:24:21.200Z"
   },
   "twelve-faces": {
    "oid": "9297c1ace38b47921c7081d61783002dcc43f471",
@@ -481,12 +489,12 @@
    "checkedAt": "2026-12-11T05:28:43.324Z"
   },
   "witness-kit": {
-   "oid": "c6e869a16ded5d5de0165eca68e28e340a615a98",
+   "oid": "f883e3599b68cfd7b932e8be4581fce982bae45c",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-10T05:30:36.574Z"
+   "checkedAt": "2026-12-16T05:24:22.294Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:29:35.250Z",
+ "generated": "2026-12-16T05:24:22.297Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -779,6 +779,26 @@
    },
    "judge": {
     "what": "a claimed reading of a comparison is right when konomi-regress's own compare and gate find exactly the holes it names (or refuse the comparison as inadmissible)"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "let-there-be-light",
+   "repo": "sjgant80-hub/let-there-be-light",
+   "kind": "repo",
+   "purpose": "One AI organism, organ by organ: a Konomi body, a mind-law drawn from Gary W. Floyd's papers, Kar as the self and witness as the spine. Each organ shows only the status its own record earned, and the page re-runs its own claims in your browser.",
+   "lane": {
+    "id": "let-there-be-light-claims",
+    "accepts": "a recorded run of this page's own sealed claims (data/run.json)",
+    "refuses": "anything that is not such a run"
+   },
+   "interface": {
+    "in": "{\"v\":\"let-there-be-light-run/1\",\"seal\":\"1b7d7c68263dd6ada7b9f3f71ff6f1b13b76ee16a1defccf7057e6f243316f74\",\"registry\":{\"organs\":18,\"problems\":0,\"redsKept\":19,\"claimsPassed\":38,\"claimsFailed\":19,\"foldStatus\":\"red\",\"designs\":[\"blockarray\",\"gep\",\"dream\",\"ethics\"],\"designsClean\":true,\"byStatus\":{\"proved\":3,\"mixed\":7,\"red\":1,\"built\":3,\"design\":4},\"gatesClean\":11,\"mutantsKilled\":1833,\"mutantsTotal\":1844},\"statusDigest\":\"6db967dd6cd156566803661621d5c3c291d2f43198dde87a997d6d0217e37e60\",\"sealedStatusDigest\":\"6db967dd6cd156566803661621d5c3c291d2f43198dde87a997d6d0217e37e60\",\"trace\":{\"pass\":true,\"passed\":8,\"total\":8},\"ethics\":{\"cases\":2000,\"pass\":52,\"block\":1418,\"pending\":530,\"leaks\":0,\"compensated\":0},\"dream\":{\"cases\":500,\"found\":3331,\"kept\":165,\"forgotten\":1863,\"flagged\":1303,\"breaks\":0},\"chain\":{\"links\":18,\"ok\":true,\"tried\":18,\"caught\":18},\"tamper\":{\"tried\":30,\"caught\":30,\"byRules\":22,\"byHash\":30},\"credit\":{\"violations\":[],\"thomas\":true,\"gary\":true}}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
