@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:23:08.657Z",
+ "generated": "2026-12-19T05:23:00.356Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -784,6 +784,26 @@
    "verdict": "cell"
   },
   {
+   "name": "konomi-mesh",
+   "repo": "sjgant80-hub/konomi-mesh",
+   "kind": "repo",
+   "purpose": "One sovereign mind that keeps working as the device gets smaller: it reads your notes, answers with a sentence of them or says it does not know, and runs, Konomi-compressed, from a laptop to a phone to a tiny CPU node to a mesh. Its claims are registered before the run and a failed claim stays on the page.",
+   "lane": {
+    "id": "konomi-mesh-claims",
+    "accepts": "a recorded run of konomi-mesh: rungs, layers, k2, k3 and k4, one measurement block for each claim K1 to K4 (see CLAIMS.md)",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"rungs\":{\"laptop\":{\"bytesModel\":2000000,\"bytesAll\":4000000,\"file\":null,\"reloadExact\":1,\"runnerSame\":1},\"phone\":{\"bytesModel\":500000,\"bytesAll\":1000000,\"file\":500000,\"reloadExact\":1,\"runnerSame\":1},\"node\":{\"bytesModel\":200000,\"bytesAll\":400000,\"file\":200000,\"reloadExact\":1,\"runnerSame\":1}},\"layers\":{\"laptop\":{\"vectors\":12000,\"messages\":80,\"answers\":160},\"pho…",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run, or a claim has nothing measured"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
    "name": "konomi-regress",
    "repo": "sjgant80-hub/konomi-regress",
    "kind": "repo",
@@ -1207,10 +1227,10 @@
    "name": "the-weave",
    "repo": "sjgant80-hub/the-weave",
    "kind": "repo",
-   "purpose": "One sovereign mind in your browser: it remembers what it reads, answers cheap, plans before it acts, and speaks a private tongue to other agents. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "purpose": "One sovereign mind in your browser: it quotes your own notes back or says it has nothing, learns them as it reads, hands its unsure questions to a bigger reader, plans before it acts, and speaks a private tongue to other agents. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
    "lane": {
     "id": "the-weave-claims",
-    "accepts": "a recorded run of the weave: one measurement block for each claim, u1 to u7 (see CLAIMS.md)",
+    "accepts": "a recorded run of the weave: one measurement block for each claim, u1 to u10 and u5v (see CLAIMS.md)",
     "refuses": "anything that is not a run"
    },
    "interface": {

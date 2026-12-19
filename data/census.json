@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T05:23:08.657Z",
- "scanned": 1839,
+ "generated": "2026-12-19T05:23:00.356Z",
+ "scanned": 1840,
  "archived": 135,
- "live": 1704,
- "declared": 65,
- "describes": 64,
- "admitted": 64,
+ "live": 1705,
+ "declared": 66,
+ "describes": 65,
+ "admitted": 65,
  "notAdmitted": 1,
  "unchecked": 0,
  "genomeLess": 1639,
@@ -251,6 +251,12 @@
    "verdict": "cell"
   },
   {
+   "name": "konomi-mesh",
+   "lane": "konomi-mesh-claims",
+   "describes": true,
+   "verdict": "cell"
+  },
+  {
    "name": "konomi-regress",
    "lane": "eval-run-comparison",
    "describes": true,
@@ -472,9 +478,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "0a5a6dc3a704117774753560bc6d943989d36c2b",
-   "reused": false,
-   "checkedAt": "2026-12-18T05:22:57.962Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-18T05:22:57.962Z"
   },
   {
    "name": "consumer-rights-cell",
@@ -496,9 +501,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "12c21248a10ab266c439894e6a6d0c71faf1e2cb",
+   "oid": "c495e455517be1b05b87e8f6bcdb42c1bce82ff0",
    "reused": false,
-   "checkedAt": "2026-12-18T05:23:00.694Z",
+   "checkedAt": "2026-12-19T05:22:55.955Z",
    "why": "its HEAD moved"
   },
   {
@@ -514,9 +519,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "471311af167bff3e3df78e2cac166e2323c74697",
-   "reused": false,
-   "checkedAt": "2026-12-18T05:23:02.242Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-18T05:23:02.242Z"
   },
   {
    "name": "genome-fold",
@@ -683,9 +687,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "75b1b66781f895482ddd8762bfcae2cce93a2f49",
-   "reused": false,
-   "checkedAt": "2026-12-18T05:23:03.398Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-18T05:23:03.398Z"
   },
   {
    "name": "kar-tally",
@@ -736,6 +739,15 @@
    "checkedAt": "2026-12-16T05:23:56.052Z"
   },
   {
+   "name": "konomi-mesh",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "oid": "44c1d12cb17079db0ef81683a4f781aaefbd8cfd",
+   "reused": false,
+   "checkedAt": "2026-12-19T05:22:57.425Z",
+   "why": "not checked before"
+  },
+  {
    "name": "konomi-regress",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
@@ -756,9 +768,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "67b9c53025b4a1c2522ef9ac819cd601f42106bb",
-   "reused": false,
-   "checkedAt": "2026-12-18T05:23:04.835Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-18T05:23:04.835Z"
   },
   {
    "name": "ministry-chamber",
@@ -852,9 +863,9 @@
    "name": "self-optimizing-harness",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "4db2c5efac120f3cde8a201a9922470634fa1e5d",
+   "oid": "dc5a113d2e6baca5be1988b93874ac82c6c42f19",
    "reused": false,
-   "checkedAt": "2026-12-18T05:23:06.046Z",
+   "checkedAt": "2026-12-19T05:22:58.798Z",
    "why": "its HEAD moved"
   },
   {
@@ -909,10 +920,10 @@
    "name": "the-weave",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "cb5a019be364c8243162094dc0825d7d2ca6fe3c",
+   "oid": "39334da2fddab42a6c8e56f6e4a4c42d4b28e02d",
    "reused": false,
-   "checkedAt": "2026-12-18T05:23:07.220Z",
-   "why": "not checked before"
+   "checkedAt": "2026-12-19T05:23:00.347Z",
+   "why": "its HEAD moved"
   },
   {
    "name": "twelve-faces",
@@ -935,29 +946,27 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "1bcd9ede3fd779bf68c4cbbd392b29200544e0e6",
-   "reused": false,
-   "checkedAt": "2026-12-18T05:23:08.649Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-18T05:23:08.649Z"
   }
  ],
  "cache": {
   "on": true,
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
-  "checked": 65,
-  "hits": 57,
-  "misses": 8,
-  "hitRate": 87.7,
+  "checked": 66,
+  "hits": 62,
+  "misses": 4,
+  "hitRate": 93.9,
   "why": {
-   "same HEAD, same checker, under 7 days old": 57,
-   "the verdict is 7 or more days old": 2,
-   "its HEAD moved": 2,
-   "not checked before": 4
+   "same HEAD, same checker, under 7 days old": 62,
+   "its HEAD moved": 3,
+   "not checked before": 1
   }
  },
  "took": {
-  "listingMs": 135754,
-  "checkingMs": 12344,
-  "totalMs": 148098
+  "listingMs": 130176,
+  "checkingMs": 7678,
+  "totalMs": 137854
  }
 }

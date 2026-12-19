@@ -89,12 +89,12 @@
    "checkedAt": "2026-12-16T05:23:26.847Z"
   },
   "estate-genome": {
-   "oid": "12c21248a10ab266c439894e6a6d0c71faf1e2cb",
+   "oid": "c495e455517be1b05b87e8f6bcdb42c1bce82ff0",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-18T05:23:00.694Z"
+   "checkedAt": "2026-12-19T05:22:55.955Z"
   },
   "falljustice": {
    "oid": "debecc0fa8f359b91a9ed0d809374fc7b87e4349",
@@ -328,6 +328,14 @@
    "reasons": [],
    "checkedAt": "2026-12-16T05:23:56.052Z"
   },
+  "konomi-mesh": {
+   "oid": "44c1d12cb17079db0ef81683a4f781aaefbd8cfd",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-19T05:22:57.425Z"
+  },
   "konomi-regress": {
    "oid": "a0bbc5d8a391b8e56701ce8acd01b00dc6a2d61b",
    "checker": "80cc6eb9613df6f5",
@@ -441,12 +449,12 @@
    "checkedAt": "2026-12-16T05:24:09.769Z"
   },
   "self-optimizing-harness": {
-   "oid": "4db2c5efac120f3cde8a201a9922470634fa1e5d",
+   "oid": "dc5a113d2e6baca5be1988b93874ac82c6c42f19",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-18T05:23:06.046Z"
+   "checkedAt": "2026-12-19T05:22:58.798Z"
   },
   "sovereign-mind": {
    "oid": "fc487ee18b1b208f9abf09b1cf1b5ae072ade0e2",
@@ -497,12 +505,12 @@
    "checkedAt": "2026-12-16T05:24:21.200Z"
   },
   "the-weave": {
-   "oid": "cb5a019be364c8243162094dc0825d7d2ca6fe3c",
+   "oid": "39334da2fddab42a6c8e56f6e4a4c42d4b28e02d",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-18T05:23:07.220Z"
+   "checkedAt": "2026-12-19T05:23:00.347Z"
   },
   "twelve-faces": {
    "oid": "ed544d15d7a703f061b0e60147445b35531c56ce",
