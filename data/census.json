@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-19T05:23:00.356Z",
- "scanned": 1840,
+ "generated": "2026-12-20T05:23:00.884Z",
+ "scanned": 1842,
  "archived": 135,
- "live": 1705,
+ "live": 1707,
  "declared": 66,
  "describes": 65,
  "admitted": 65,
  "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1639,
+ "genomeLess": 1641,
  "cells": [
   {
    "name": "agent-audit-conformance",
@@ -501,9 +501,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "c495e455517be1b05b87e8f6bcdb42c1bce82ff0",
+   "oid": "6bb61ffb02948e7845740d79b55b9656cff877f4",
    "reused": false,
-   "checkedAt": "2026-12-19T05:22:55.955Z",
+   "checkedAt": "2026-12-20T05:23:00.874Z",
    "why": "its HEAD moved"
   },
   {
@@ -743,9 +743,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "44c1d12cb17079db0ef81683a4f781aaefbd8cfd",
-   "reused": false,
-   "checkedAt": "2026-12-19T05:22:57.425Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-19T05:22:57.425Z"
   },
   {
    "name": "konomi-regress",
@@ -864,9 +863,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "dc5a113d2e6baca5be1988b93874ac82c6c42f19",
-   "reused": false,
-   "checkedAt": "2026-12-19T05:22:58.798Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-19T05:22:58.798Z"
   },
   {
    "name": "sovereign-mind",
@@ -921,9 +919,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "39334da2fddab42a6c8e56f6e4a4c42d4b28e02d",
-   "reused": false,
-   "checkedAt": "2026-12-19T05:23:00.347Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-19T05:23:00.347Z"
   },
   {
    "name": "twelve-faces",
@@ -955,18 +952,17 @@
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
   "checked": 66,
-  "hits": 62,
-  "misses": 4,
-  "hitRate": 93.9,
+  "hits": 65,
+  "misses": 1,
+  "hitRate": 98.5,
   "why": {
-   "same HEAD, same checker, under 7 days old": 62,
-   "its HEAD moved": 3,
-   "not checked before": 1
+   "same HEAD, same checker, under 7 days old": 65,
+   "its HEAD moved": 1
   }
  },
  "took": {
-  "listingMs": 130176,
-  "checkingMs": 7678,
-  "totalMs": 137854
+  "listingMs": 130813,
+  "checkingMs": 5220,
+  "totalMs": 136033
  }
 }
