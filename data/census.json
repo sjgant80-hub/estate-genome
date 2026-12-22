@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T05:25:29.147Z",
- "scanned": 1842,
+ "generated": "2026-12-22T05:24:12.401Z",
+ "scanned": 1845,
  "archived": 135,
- "live": 1707,
- "declared": 66,
- "describes": 65,
- "admitted": 65,
+ "live": 1710,
+ "declared": 67,
+ "describes": 66,
+ "admitted": 66,
  "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1641,
+ "genomeLess": 1643,
  "cells": [
   {
    "name": "agent-audit-conformance",
@@ -353,6 +353,12 @@
    "verdict": "cell"
   },
   {
+   "name": "sovereign-workbench",
+   "lane": "sovereign-workbench-claims",
+   "describes": true,
+   "verdict": "cell"
+  },
+  {
    "name": "the-climb",
    "lane": "the-climb-step",
    "describes": true,
@@ -470,8 +476,9 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "840e2ea311faec3cb817371e515c1c220e576f41",
-   "reused": true,
-   "checkedAt": "2026-12-14T05:29:46.013Z"
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:00.029Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "browser-swarm",
@@ -501,9 +508,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "6da6ead107bbade39f744ab8d4e8bafa3a9755b0",
+   "oid": "f92eecb7ae65ee4a7536090eeee4823da7ddc072",
    "reused": false,
-   "checkedAt": "2026-12-21T05:25:29.137Z",
+   "checkedAt": "2026-12-22T05:24:02.438Z",
    "why": "its HEAD moved"
   },
   {
@@ -518,17 +525,19 @@
    "name": "gate-diffusion",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "471311af167bff3e3df78e2cac166e2323c74697",
-   "reused": true,
-   "checkedAt": "2026-12-18T05:23:02.242Z"
+   "oid": "4afe824a935dcc590e53101027caf47f2edbe547",
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:03.933Z",
+   "why": "its HEAD moved"
   },
   {
    "name": "genome-fold",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "19d4ac4919ea99bbba3ae69d85e69e5b42f3d4f9",
-   "reused": true,
-   "checkedAt": "2026-12-14T05:29:51.027Z"
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:05.065Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "git-revert-for-ai",
@@ -703,8 +712,9 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "bf6fdc084c9beed9274b545cdd1acf9246c64dc3",
-   "reused": true,
-   "checkedAt": "2026-12-14T05:29:55.587Z"
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:06.088Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "key-bridge",
@@ -742,9 +752,10 @@
    "name": "konomi-mesh",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "44c1d12cb17079db0ef81683a4f781aaefbd8cfd",
-   "reused": true,
-   "checkedAt": "2026-12-19T05:22:57.425Z"
+   "oid": "f57474e83ad91a3e86eec2af114fadf03e3b55ec",
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:07.288Z",
+   "why": "its HEAD moved"
   },
   {
    "name": "konomi-regress",
@@ -766,9 +777,10 @@
    "name": "live-weights",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "67b9c53025b4a1c2522ef9ac819cd601f42106bb",
-   "reused": true,
-   "checkedAt": "2026-12-18T05:23:04.835Z"
+   "oid": "c9c74c3bf998cd141a520c5780bce1fe734fb55a",
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:08.583Z",
+   "why": "its HEAD moved"
   },
   {
    "name": "ministry-chamber",
@@ -875,6 +887,15 @@
    "checkedAt": "2026-12-17T05:23:58.337Z"
   },
   {
+   "name": "sovereign-workbench",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "oid": "6dc7c1a78054b236fbc1dade523f3a2288c6dd7f",
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:09.899Z",
+   "why": "not checked before"
+  },
+  {
    "name": "the-climb",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
@@ -942,27 +963,30 @@
    "name": "world-engine",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "1bcd9ede3fd779bf68c4cbbd392b29200544e0e6",
-   "reused": true,
-   "checkedAt": "2026-12-18T05:23:08.649Z"
+   "oid": "74cd42e5a450a112867e9d2450c1f7a36f448ae5",
+   "reused": false,
+   "checkedAt": "2026-12-22T05:24:12.393Z",
+   "why": "its HEAD moved"
   }
  ],
  "cache": {
   "on": true,
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
-  "checked": 66,
-  "hits": 65,
-  "misses": 1,
-  "hitRate": 98.5,
+  "checked": 67,
+  "hits": 58,
+  "misses": 9,
+  "hitRate": 86.6,
   "why": {
-   "same HEAD, same checker, under 7 days old": 65,
-   "its HEAD moved": 1
+   "same HEAD, same checker, under 7 days old": 58,
+   "the verdict is 7 or more days old": 3,
+   "its HEAD moved": 5,
+   "not checked before": 1
   }
  },
  "took": {
-  "listingMs": 131635,
-  "checkingMs": 3407,
-  "totalMs": 135042
+  "listingMs": 135969,
+  "checkingMs": 13745,
+  "totalMs": 149714
  }
 }

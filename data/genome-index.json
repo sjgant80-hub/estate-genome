@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:25:29.147Z",
+ "generated": "2026-12-22T05:24:12.401Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -790,7 +790,7 @@
    "purpose": "One sovereign mind that keeps working as the device gets smaller: it reads your notes, answers with a sentence of them or says it does not know, and runs, Konomi-compressed, from a laptop to a phone to a tiny CPU node to a mesh. Its claims are registered before the run and a failed claim stays on the page.",
    "lane": {
     "id": "konomi-mesh-claims",
-    "accepts": "a recorded run of konomi-mesh: rungs, layers, k2, k3 and k4, one measurement block for each claim K1 to K4 (see CLAIMS.md)",
+    "accepts": "a recorded run of konomi-mesh, round 2: rungs, layers, k2, k3 and k4, one measurement block for each claim K1 to K4 (see CLAIMS.md)",
     "refuses": "anything that is not a run"
    },
    "interface": {
@@ -854,11 +854,11 @@
     "refuses": "anything that is not such a run"
    },
    "interface": {
-    "in": "{\"v\": \"live-weights-run/1\", \"memory\": {\"rows\": [{\"tokens\": 1000, \"ttt\": 16640, \"kv\": 262400}, {\"tokens\": 1000000, \"ttt\": 16640, \"kv\": 268435712}]}, \"needle\": {\"params\": {\"ttt\": 100, \"attn\": 101}, \"lengths\": [{\"L\": 1024, \"n\": 10, \"ttt\": 9, \"kvEqual\": 1}, {\"L\": 4096, \"n\": 10, \"ttt\": 6, \"kvEqual\": 2}, {\"L\": 16384, \"n\": 10, \"ttt\": 6, \"kvEqual\": 1}, {\"L\": 32768, \"n\": 10, \"ttt\": 6, \"kvEqual\": 1}]}, \"rules\": {\"shiftAt\": 10, \"curve\": {\"ttt\": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0.1, 0.4, 0.8, 0.85, 0.9, 1, 1, 1, 1, 1], \"frozen\": [0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125]}}, \"gate\": {\"files\": {\"src/tape.mjs\": {\"total\": 20, \"killed\": 20, \"survived\": 0, \"clean\": true}, \"src/ttt.mjs\": {\"total\": 10, \"killed\": 10, \"survived\": 0, \"clean\": true}}}}",
-    "out": "verified when all six claims pass on the run; unverified when any fails; refused when what is given is not a run"
+    "in": "{\"v\": \"live-weights-run/1\", \"memory\": {\"rows\": [{\"tokens\": 1000, \"ttt\": 16640, \"kv\": 262400}, {\"tokens\": 1000000, \"ttt\": 16640, \"kv\": 268435712}]}, \"needle\": {\"params\": {\"ttt\": 100, \"attn\": 101}, \"lengths\": [{\"L\": 1024, \"n\": 10, \"ttt\": 9, \"kvEqual\": 1}, {\"L\": 4096, \"n\": 10, \"ttt\": 6, \"kvEqual\": 2}, {\"L\": 16384, \"n\": 10, \"ttt\": 6, \"kvEqual\": 1}, {\"L\": 32768, \"n\": 10, \"ttt\": 6, \"kvEqual\": 1}, {\"L\": 262144, \"n\": 10, \"ttt\": 9, \"kvEqual\": 1}]}, \"rules\": {\"shiftAt\": 10, \"curve\": {\"ttt\": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0.1, 0.4, 0.8, 0.85, 0.9, 1, 1, 1, 1, 1], \"frozen\": [0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125]}}, \"gate\": {\"files\": {\"src/tape.mjs\": {\"total\": 20, \"killed\": 20, \"survived\": 0, \"clean\": true}, \"src/ttt.mjs\": {\"total\": 10, \"killed\": 10, \"survived\": 0, \"clean\": true}}}}",
+    "out": "verified when all seven claims pass on the run; unverified when any fails; refused when what is given is not a run"
    },
    "judge": {
-    "what": "a run is verified only when every pre-registered claim (T1-T6) passes on it"
+    "what": "a run is verified only when every pre-registered claim (T1-T7) passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
@@ -1119,6 +1119,26 @@
    },
    "judge": {
     "what": "the runs are verified only when every pre-registered claim of every sealed stage passes on them"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "sovereign-workbench",
+   "repo": "sjgant80-hub/sovereign-workbench",
+   "kind": "repo",
+   "purpose": "One private workbench in your browser: ask your own files and get a quote or a refusal, plan, generate from your schema, learn your long document as it reads, and export everything as one file. It runs offline, and every answer carries a receipt you can re-run. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the",
+   "lane": {
+    "id": "sovereign-workbench-claims",
+    "accepts": "a recorded sealed run: the Node runs and the Chrome runs of each sealed workspace, with the network measurement",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"node\":{\"runs\":[{\"seed\":1,\"organs\":{\"the-weave\":{\"ran\":3,\"failed\":0}},\"cases\":[{\"kind\":\"agree\",\"decision\":\"ANSWER\",\"valueOk\":true}],\"receiptHashes\":[\"a\"],\"chainDigest\":\"d\",\"chain\":true}]},\"browser\":{\"runs\":[],\"net\":{\"total\":9,\"requests\":9,\"thirdParty\":0,\"withBody\":0,\"hosts\":[],\"offlineOk\":true}}}",
+    "out": "verified when every claim W1 to W5 passes on the run; unverified when any fails; refused when what is given is not a run, or a claim has nothing measured"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"

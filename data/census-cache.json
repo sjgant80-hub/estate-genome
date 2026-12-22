@@ -62,7 +62,7 @@
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-14T05:29:46.013Z"
+   "checkedAt": "2026-12-22T05:24:00.029Z"
   },
   "browser-swarm": {
    "oid": "0a5a6dc3a704117774753560bc6d943989d36c2b",
@@ -89,12 +89,12 @@
    "checkedAt": "2026-12-16T05:23:26.847Z"
   },
   "estate-genome": {
-   "oid": "6da6ead107bbade39f744ab8d4e8bafa3a9755b0",
+   "oid": "f92eecb7ae65ee4a7536090eeee4823da7ddc072",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-21T05:25:29.137Z"
+   "checkedAt": "2026-12-22T05:24:02.438Z"
   },
   "falljustice": {
    "oid": "debecc0fa8f359b91a9ed0d809374fc7b87e4349",
@@ -105,12 +105,12 @@
    "checkedAt": "2026-12-16T05:23:30.694Z"
   },
   "gate-diffusion": {
-   "oid": "471311af167bff3e3df78e2cac166e2323c74697",
+   "oid": "4afe824a935dcc590e53101027caf47f2edbe547",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-18T05:23:02.242Z"
+   "checkedAt": "2026-12-22T05:24:03.933Z"
   },
   "genome-fold": {
    "oid": "19d4ac4919ea99bbba3ae69d85e69e5b42f3d4f9",
@@ -118,7 +118,7 @@
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-14T05:29:51.027Z"
+   "checkedAt": "2026-12-22T05:24:05.065Z"
   },
   "git-revert-for-ai": {
    "oid": "aef3603776aaedc80e972f5b24ba2d4395a572f4",
@@ -294,7 +294,7 @@
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-14T05:29:55.587Z"
+   "checkedAt": "2026-12-22T05:24:06.088Z"
   },
   "key-bridge": {
    "oid": "a343f3b94ee5b167828a0903d9f9d3e12aecb547",
@@ -329,12 +329,12 @@
    "checkedAt": "2026-12-16T05:23:56.052Z"
   },
   "konomi-mesh": {
-   "oid": "44c1d12cb17079db0ef81683a4f781aaefbd8cfd",
+   "oid": "f57474e83ad91a3e86eec2af114fadf03e3b55ec",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-19T05:22:57.425Z"
+   "checkedAt": "2026-12-22T05:24:07.288Z"
   },
   "konomi-regress": {
    "oid": "a0bbc5d8a391b8e56701ce8acd01b00dc6a2d61b",
@@ -353,12 +353,12 @@
    "checkedAt": "2026-12-17T05:23:48.801Z"
   },
   "live-weights": {
-   "oid": "67b9c53025b4a1c2522ef9ac819cd601f42106bb",
+   "oid": "c9c74c3bf998cd141a520c5780bce1fe734fb55a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-18T05:23:04.835Z"
+   "checkedAt": "2026-12-22T05:24:08.583Z"
   },
   "ministry-chamber": {
    "oid": "aca320a73970c1a3aa8bcc4c1288282764e28471",
@@ -464,6 +464,14 @@
    "reasons": [],
    "checkedAt": "2026-12-17T05:23:58.337Z"
   },
+  "sovereign-workbench": {
+   "oid": "6dc7c1a78054b236fbc1dade523f3a2288c6dd7f",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-22T05:24:09.899Z"
+  },
   "the-climb": {
    "oid": "f60b9c6bc8bd2e0c3247f3ab04503bbca8e24e6f",
    "checker": "80cc6eb9613df6f5",
@@ -529,12 +537,12 @@
    "checkedAt": "2026-12-16T05:24:22.294Z"
   },
   "world-engine": {
-   "oid": "1bcd9ede3fd779bf68c4cbbd392b29200544e0e6",
+   "oid": "74cd42e5a450a112867e9d2450c1f7a36f448ae5",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-18T05:23:08.649Z"
+   "checkedAt": "2026-12-22T05:24:12.393Z"
   }
  }
 }
