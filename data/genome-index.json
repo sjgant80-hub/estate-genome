@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T05:24:12.401Z",
+ "generated": "2026-12-23T05:23:07.082Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -1099,6 +1099,46 @@
    },
    "judge": {
     "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "sovereign-compliance",
+   "repo": "sjgant80-hub/sovereign-compliance",
+   "kind": "repo",
+   "purpose": "The compliance evidence tool that refuses to mark a control met without a real artifact: ISO/IEC 42001, 27001, ISO 9001, 45001, UK GDPR and SOC 2, mapped to your own records on your own machine. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "sovereign-compliance-claims",
+    "accepts": "a recorded run of the console: the measured result for each of the nine claims (S1-S9)",
+    "refuses": "anything that is not a sovereign-compliance run"
+   },
+   "interface": {
+    "in": "a sovereign-compliance-run/1 record: the console walk, the engine hashes, the planted-truth counts, the auditor re-run, the contact fields, the page law and the matrix summary",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every one of the nine claims (S1-S9) passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "sovereign-law",
+   "repo": "sjgant80-hub/sovereign-law",
+   "kind": "repo",
+   "purpose": "The AI a law firm can actually use on real client files — sovereign, provable, never invents. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "sovereign-law-claims",
+    "accepts": "a recorded run of the console: the measured result for each of the six claims (S1-S6)",
+    "refuses": "anything that is not a sovereign-law run"
+   },
+   "interface": {
+    "in": "{\"planned\":2,\"records\":[{\"before\":false,\"after\":true},{\"before\":true,\"after\":true}]}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every one of the six claims (S1-S6) passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"

@@ -89,12 +89,12 @@
    "checkedAt": "2026-12-16T05:23:26.847Z"
   },
   "estate-genome": {
-   "oid": "f92eecb7ae65ee4a7536090eeee4823da7ddc072",
+   "oid": "3f437aa5677aa93208ed5a4a4c63732719b9f29a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-22T05:24:02.438Z"
+   "checkedAt": "2026-12-23T05:23:04.860Z"
   },
   "falljustice": {
    "oid": "debecc0fa8f359b91a9ed0d809374fc7b87e4349",
@@ -455,6 +455,22 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "checkedAt": "2026-12-19T05:22:58.798Z"
+  },
+  "sovereign-compliance": {
+   "oid": "c09be5f992bc799bb32015356628d4cc85fd7de3",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-23T05:23:06.004Z"
+  },
+  "sovereign-law": {
+   "oid": "3c1f14ad68525ffc7db3b409114ae655b9a082d5",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-23T05:23:07.072Z"
   },
   "sovereign-mind": {
    "oid": "fc487ee18b1b208f9abf09b1cf1b5ae072ade0e2",
