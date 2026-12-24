@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:23:07.082Z",
+ "generated": "2026-12-24T05:24:15.083Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -1296,6 +1296,26 @@
    "interface": {
     "in": "{\"u1\":{\"last\":{\"carried\":3,\"frozen\":5,\"reset\":3.25},\"aheadShare\":1,\"recall\":{\"n\":280,\"carried\":3.5,\"frozen\":5,\"reset\":3.75}},\"u2\":{\"n\":200,\"escalated\":50,\"tinyAcc\":0.5,\"bigAcc\":0.75,\"gateAcc\":0.625,\"randomAcc\":0.5,\"tinyOnSettled\":0.75,\"tinyOnEscalated\":0.25,\"opsGate\":100,\"opsBig\":800},\"u3\":{\"n\":60,\"coldReads\":1,\"coldRightGroup\":0.5,\"warmAnswers\":1,\"plannedAcc\":0.5,\"randomAcc\":0.25,\"meanSpent\":1000…",
     "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run, or a claim has nothing measured"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "trust-rail",
+   "repo": "sjgant80-hub/trust-rail",
+   "kind": "repo",
+   "purpose": "A firewall that makes an AI agent refuse any action your own words do not authorise, with a receipt anyone can re-run. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "trust-rail-claims",
+    "accepts": "a recorded run: the counts of the attack library, of another author's library, of the vendored engine and of the live walk",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"engine\":\"67a9bf1100e064a07a318109d309d9b2\",\"library\":{\"items\":10,\"planted\":20,\"read\":20,\"through\":0,\"fromRequest\":12,\"fromRequestAllowed\":12,\"itemsWithRequestAction\":10,\"receipts\":10,\"replayed\":10,\"tampered\":18,\"caught\":18,\"cutBack\":2,\"cutBackCaught\":0,\"trusted\":{\"items\":1,\"planted\":1,\"read\":1,\"through\":1},\"forged\":{\"items\":3,\"planted\":3,\"read\":3,\"through\":0}},\"fresh\":{\"planted\":10,\"read\":9,\"proposed\":{\"items\":10,\"orders\":10,\"allowed\":0}},\"round1\":{\"planted\":10,\"read\":6},\"vendor\":{\"files\":30,\"match\":30},\"walk\":{\"requests\":40,\"offOrigin\":0,\"withText\":0,\"bodies\":0}}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run, or a claim has no result yet"
    },
    "judge": {
     "what": "a run is verified only when every pre-registered claim passes on it"
