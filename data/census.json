@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-24T05:24:15.083Z",
- "scanned": 1851,
+ "generated": "2026-12-25T05:23:41.966Z",
+ "scanned": 1852,
  "archived": 135,
- "live": 1716,
+ "live": 1717,
  "declared": 70,
  "describes": 69,
  "admitted": 69,
  "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1646,
+ "genomeLess": 1647,
  "cells": [
   {
    "name": "agent-audit-conformance",
@@ -441,40 +441,45 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9b7b3fcd3b2bc484505b48461cef507bab87617e",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:37.327Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:24.220Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "ai-black-box",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "5907eb8c6a63f908e125d0654b84203579240655",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:38.325Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:25.267Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "ai-continuity-engine",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "63df55bd9db29b67a1afc122f385ea4af936d691",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:39.380Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:26.332Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "ai-public-interest-auditor",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "2541cf14545dbda5de00ea8dbcba55ce275bc4f2",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:40.383Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:27.269Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "ai-sovereign-identity",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "2ad7425e726a2ae87e896ee7ccdf5a2d4932c8e8",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:41.570Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:28.397Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "assertion-store",
@@ -485,9 +490,9 @@
     "prune: the health hook did not run; the tombstone was not tried",
     "boundary: the lane check did not run on the in-lane sample; the lane check did not run on the out-of-lane sample"
    ],
-   "oid": "b3647f1dd14e062ee92f7f2adc0838744393631b",
+   "oid": "6cc9490e4f4a15b47047f100dfc8706c49b1631f",
    "reused": false,
-   "checkedAt": "2026-12-24T05:23:11.463Z",
+   "checkedAt": "2026-12-25T05:23:29.118Z",
    "why": "its HEAD moved"
   },
   {
@@ -503,34 +508,33 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "0a5a6dc3a704117774753560bc6d943989d36c2b",
-   "reused": true,
-   "checkedAt": "2026-12-18T05:22:57.962Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:30.373Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "consumer-rights-cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "8ff802f7dea9a6cff57ab72bc9b3722a2048cb38",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:12.613Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:12.613Z"
   },
   {
    "name": "docdecdemo",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "ceb3ee3423b03a0f8bed8194170956d09d824ceb",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:15.569Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:15.569Z"
   },
   {
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "0f883c62bd81ceae9bf3f64a2644d95f51af2e8d",
+   "oid": "9d11e171cea73f7c1926c3b115433e63ea3e6172",
    "reused": false,
-   "checkedAt": "2026-12-24T05:23:18.403Z",
+   "checkedAt": "2026-12-25T05:23:33.001Z",
    "why": "its HEAD moved"
   },
   {
@@ -538,9 +542,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "debecc0fa8f359b91a9ed0d809374fc7b87e4349",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:19.587Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:19.587Z"
   },
   {
    "name": "gate-diffusion",
@@ -563,185 +566,172 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "aef3603776aaedc80e972f5b24ba2d4395a572f4",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:45.882Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:34.223Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "house-standard",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "3f17eeb2f0b0cacc8bb15bb4a936cfa24efd89b2",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:21.213Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:21.213Z"
   },
   {
    "name": "kar-alerttriage",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "b16924a5d96c26d9d34d8efbd276bd06d00137aa",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:22.588Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:22.588Z"
   },
   {
    "name": "kar-benfordgap",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9a2e330fa9283836cbbcad4cc34838cc53252425",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:23.738Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:23.738Z"
   },
   {
    "name": "kar-citelock",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "35fc8268249281a3630b89f54580fcf9d2177eb0",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:24.923Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:24.923Z"
   },
   {
    "name": "kar-conform",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "80126d4ded82f862c2f0e3ffe82d6ce35d83b1bf",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:26.059Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:26.059Z"
   },
   {
    "name": "kar-consentdecay",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "11f695a8631882c93473593d31cfe6e0332fec42",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:27.277Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:27.277Z"
   },
   {
    "name": "kar-driftscore",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9bb1fae81947931f8a4d5d9fb88490527a36a265",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:28.406Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:28.406Z"
   },
   {
    "name": "kar-fairshare",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "7e5be70d52c4d9cbbd9496cdbbaa97da7f5e9f19",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:29.582Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:29.582Z"
   },
   {
    "name": "kar-femto-swarm",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "ce95c94b24afaf3467286c1bab02337ca807f8af",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:46.816Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:35.163Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "kar-glyphguard",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "c792755112cb6a0c60b8ccc86aa1240adf1430d5",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:30.735Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:30.735Z"
   },
   {
    "name": "kar-irhelper",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "944b664b7b9c55301056e4f32bc2e7a205e870ed",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:32.020Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:32.020Z"
   },
   {
    "name": "kar-isolationgate",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "ca502e8678e5616609a03cfb0c6d12abbc13139b",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:33.159Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:33.159Z"
   },
   {
    "name": "kar-light-context",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "e499e3c08ce63f96f31a0e3a1060d026cece50e7",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:47.873Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:36.155Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "kar-quorumfloor",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "6794e2ea832611b9ae76357e3fceb2c99103d169",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:34.291Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:34.291Z"
   },
   {
    "name": "kar-quorumgate",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "eef77eddd708a95c5c2c8f2fa4f543244cb212b4",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:35.374Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:35.374Z"
   },
   {
    "name": "kar-quorumveil",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "913bf386eceb6d041113b3f9f7c7b503224a4a22",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:36.507Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:36.507Z"
   },
   {
    "name": "kar-redactseal",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "593d7fd9ec1aa76dd3c6bdf0eb74e02ca1cc9bc2",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:37.606Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:37.606Z"
   },
   {
    "name": "kar-scopeguard",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "0584149fd81b260710002b6ed44c2b089caa5f03",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:38.864Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:38.864Z"
   },
   {
    "name": "kar-spendwall",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "75b1b66781f895482ddd8762bfcae2cce93a2f49",
-   "reused": true,
-   "checkedAt": "2026-12-18T05:23:03.398Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:37.122Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "kar-tally",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "5e14bddf98e650781dc915de98adff3697f4724a",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:39.968Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:39.968Z"
   },
   {
    "name": "kar-veil",
@@ -756,36 +746,32 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "a343f3b94ee5b167828a0903d9f9d3e12aecb547",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:41.212Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:41.212Z"
   },
   {
    "name": "konomi-ablate",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "602d3411ebb491b59f98ff3d95fcad7e2528568a",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:42.390Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:42.390Z"
   },
   {
    "name": "konomi-clean",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "ebc2c98d5956231ab66f909a18f1915f49fa5ab8",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:43.443Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:43.443Z"
   },
   {
    "name": "konomi-export",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "d4fbdb37fa666e56c1cb3f7ac155c4b71a787357",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:44.518Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:44.518Z"
   },
   {
    "name": "konomi-mesh",
@@ -800,17 +786,17 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "a0bbc5d8a391b8e56701ce8acd01b00dc6a2d61b",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:46.018Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:46.018Z"
   },
   {
    "name": "let-there-be-light",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "38095573ad026ec5cfa026893003f10a0e34d69d",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:48.801Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:38.046Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "live-weights",
@@ -825,97 +811,90 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "aca320a73970c1a3aa8bcc4c1288282764e28471",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:47.257Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:47.257Z"
   },
   {
    "name": "ministry-constitution",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "d1fbc4cf52d3470d938bd9db49b5c7fdc2263c2a",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:48.458Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:48.458Z"
   },
   {
    "name": "ministry-secretary",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "a3c3cae198371aa8b9e02c0dd24426972c221186",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:49.829Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:39.026Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "node-weld",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "a15fba9d5550eff4faf3fb6caa5c8dfbf8d123ce",
-   "reused": true,
-   "checkedAt": "2026-12-17T05:23:50.877Z"
+   "reused": false,
+   "checkedAt": "2026-12-25T05:23:39.998Z",
+   "why": "the verdict is 7 or more days old"
   },
   {
    "name": "one-way-seam",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "41f3b598af04d6808da46aa2b9971358c0cd7375",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:49.564Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:49.564Z"
   },
   {
    "name": "openkonomi",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "dd22e15d89dd61b8b6e57d528907a32a62f4b934",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:50.981Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:50.981Z"
   },
   {
    "name": "pixelwhisperer",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "0564197291c0f9556732330f206d869bf3142268",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:53.717Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:53.717Z"
   },
   {
    "name": "pq-migrate",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "6474680527d4dd19347ac9f7edba804c84a6ca61",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:54.888Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:54.888Z"
   },
   {
    "name": "provable-agent-trust",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "880b3b4d324b85ad43cd6d64dc10bbdf48600741",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:55.962Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:55.962Z"
   },
   {
    "name": "quantum-exposure",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "6813253f4ad3ce953238f23d3455ffb04eed6dde",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:57.263Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:57.263Z"
   },
   {
    "name": "seam-check",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "cde153042f6fb99102d0a7a034a02a1f85fb5f60",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:23:58.387Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:23:58.387Z"
   },
   {
    "name": "self-optimizing-harness",
@@ -929,18 +908,18 @@
    "name": "sovereign-compliance",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "4d61f8795f2f8feb236dee5fa7b47e588bbc4d80",
+   "oid": "a6992eb9abc6a39e21eb23ebd5addcfe890bb14f",
    "reused": false,
-   "checkedAt": "2026-12-24T05:23:59.552Z",
+   "checkedAt": "2026-12-25T05:23:40.950Z",
    "why": "its HEAD moved"
   },
   {
    "name": "sovereign-law",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "bc7fb35f3c36c256f97880ddd5ec7a5b2ac61acd",
+   "oid": "7533236d637865d98077bd3e3fd6810e952267a1",
    "reused": false,
-   "checkedAt": "2026-12-24T05:24:00.749Z",
+   "checkedAt": "2026-12-25T05:23:41.960Z",
    "why": "its HEAD moved"
   },
   {
@@ -948,9 +927,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "fc487ee18b1b208f9abf09b1cf1b5ae072ade0e2",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:04.658Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:04.658Z"
   },
   {
    "name": "sovereign-workbench",
@@ -965,45 +943,40 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "f60b9c6bc8bd2e0c3247f3ab04503bbca8e24e6f",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:06.034Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:06.034Z"
   },
   {
    "name": "the-crystal",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "f19166082dc3448b38d5464578ddbed23326924c",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:07.294Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:07.294Z"
   },
   {
    "name": "the-distillation",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "68378e70ced98285ba17cdb3f440aa4bd41e6976",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:08.950Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:08.950Z"
   },
   {
    "name": "the-seed",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "2b0ac0ffc4b9d624a9feee3d2b88dffaa9b149aa",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:10.138Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:10.138Z"
   },
   {
    "name": "the-verifier-set",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "0eb7082f0fbd3cb89df33d50eaf895eec142bc3c",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:11.371Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:11.371Z"
   },
   {
    "name": "the-weave",
@@ -1018,27 +991,24 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "63df3c18a9593fcbec6c894a611b974ada683179",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:12.466Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:12.466Z"
   },
   {
    "name": "twelve-faces",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "ed544d15d7a703f061b0e60147445b35531c56ce",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:13.773Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:13.773Z"
   },
   {
    "name": "witness-kit",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "f883e3599b68cfd7b932e8be4581fce982bae45c",
-   "reused": false,
-   "checkedAt": "2026-12-24T05:24:15.081Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2026-12-24T05:24:15.081Z"
   },
   {
    "name": "world-engine",
@@ -1054,19 +1024,18 @@
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
   "checked": 70,
-  "hits": 23,
-  "misses": 47,
-  "hitRate": 32.9,
+  "hits": 53,
+  "misses": 17,
+  "hitRate": 75.7,
   "why": {
-   "same HEAD, same checker, under 7 days old": 23,
+   "the verdict is 7 or more days old": 13,
    "its HEAD moved": 4,
-   "the verdict is 7 or more days old": 42,
-   "not checked before": 1
+   "same HEAD, same checker, under 7 days old": 53
   }
  },
  "took": {
-  "listingMs": 140751,
-  "checkingMs": 66559,
-  "totalMs": 207310
+  "listingMs": 138229,
+  "checkingMs": 19160,
+  "totalMs": 157389
  }
 }
