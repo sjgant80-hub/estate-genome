@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:23:41.966Z",
+ "generated": "2026-12-26T05:24:22.700Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -219,6 +219,26 @@
    },
    "judge": {
     "what": "a claimed verdict on a letter's citations is right when falljustice's own checkLetter() gives the same verdict: it vouches only for the hand-verified table and flags pseudo-law first"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "fallvision",
+   "repo": "sjgant80-hub/fallvision",
+   "kind": "repo",
+   "purpose": "Drop a video and, on your own machine, get timestamped frames, a transcript and a grounded answer, kept as sealed evidence like a document. Eats the MIT Watch skill and gives it the estate's senses. Claims are registered before the run, the page re-derives every number, and a failed claim stays on the page.",
+   "lane": {
+    "id": "fallvision-claims",
+    "accepts": "a recorded FallVision run: its frames, sealed evidence, questions, egress walk, mutation gate, upstream state and compression",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"frames\":{\"kept\":[{\"index\":0,\"timestamp_seconds\":0}],\"candidates\":5,\"dropped\":4,\"ordered\":true,\"noNearDuplicates\":true},\"evidence\":[{\"shapeOk\":true,\"verified\":true,\"crossed\":{\"match\":true,\"held_as\":\"provisional\"}}],\"qa\":[{\"supported\":true,\"refused\":false,\"cited\":true,\"quotesOk\":true,\"inNamedNote\":true},{\"supported\":false,\"refused\":true,\"cited\":false,\"quotesOk\":true,\"inNamedNote\":false}],\"walk\":{\"cloud_off\":{\"requests\":10,\"cross_origin\":0,\"with_body\":0},\"control\":{\"caught\":true}},\"gate\":{\"files\":5,\"mutants\":30,\"killed\":30,\"baselined\":[],\"fuzz_fns\":6,\"fuzz_throws\":0},\"upstream\":{\"scripts_identical\":true,\"test_files\":16},\"compression\":{\"transcript\":{\"ratio\":3,\"roundtrip\":true},\"frames\":{\"ratio\":64,\"roundtrip\":true}}}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
