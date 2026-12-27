@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:24:22.700Z",
+ "generated": "2026-12-27T05:23:12.195Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -239,6 +239,46 @@
    },
    "judge": {
     "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "flatland-proof",
+   "repo": "sjgant80-hub/flatland-proof",
+   "kind": "repo",
+   "purpose": "Fit two learners with the identical network to grouped measurements - one allowed to posit a coordinate that was never observed, one not - and report whether the first genuinely beats the second, what value it recovered, and whether the same learner finds a phantom coordinate once the data is shuffled.",
+   "lane": {
+    "id": "flatland-proof-run",
+    "accepts": "a recorded run: a threshold table, an adaptation gain for every object with no hidden coordinate, a dimension reading for every object, and the measurement gate's verdict on each headline figure",
+    "refuses": "anything that is not such a run"
+   },
+   "interface": {
+    "in": "{\"thresholds\":{\"axis\":1.1},\"nulls\":[{\"id\":\"FLAT\",\"gain\":0.815}],\"generators\":[{\"id\":\"SPHERE\",\"hidden\":1,\"dimension\":{\"recovered\":1}}],\"ruler\":[{\"verdict\":\"MEASURED\"}]}",
+    "out": "verified when the null held on every object with no hidden coordinate, every learner carried the same weight count, the hidden dimension came back exactly on all of them, and at least one figure passed the measurement gate; unverified when any of those failed; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when the null held on every object with no hidden coordinate, every learner carried the same weight count, the hidden dimension came back exactly on all of them, and at least one figure passed the measurement gate"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "fold-confinement",
+   "repo": "sjgant80-hub/fold-confinement",
+   "kind": "repo",
+   "purpose": "Run a sealed extraction attack against your own model on your own machine and get a confinement score with an exportable receipt anyone can re-run from the seed. Its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page in red.",
+   "lane": {
+    "id": "fold-confinement-claims",
+    "accepts": "a recorded run of the extraction attack: each teacher, its roughness, and what every attacker achieved on it",
+    "refuses": "anything that is not such a run"
+   },
+   "interface": {
+    "in": "{\"teachers\":{\"FOLD2\":{\"roughness\":0.94,\"rows\":[{\"id\":\"fold-d3\",\"cap\":4,\"train\":0.00052,\"held\":0.0006,\"off\":0.002}]}}}",
+    "out": "verified when every pre-registered claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every claim registered before the run passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
@@ -1395,6 +1435,26 @@
    },
    "interface": {
     "in": "{\"seeds\":[{\"seed\":1,\"w1\":{\"trained\":0.02,\"copy\":0.08,\"random\":1},\"w2\":{\"latent\":{\"success\":25,\"n\":40},\"pixel\":{\"success\":2,\"n\":40}},\"w4\":{\"trained\":{\"r1\":0.1,\"residual\":0.5},\"untrained\":{\"residual\":0.9},\"chance\":0.0033333333333333335}}],\"speed\":{\"latentMs\":5,\"pixelMs\":100,\"backend\":\"webgpu-rollout\",\"plans\":9}}",
+    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "zod-rune",
+   "repo": "sjgant80-hub/zod-rune",
+   "kind": "repo",
+   "purpose": "A sovereign distributed mind you run on your own machines: eight organs read your own files eight different ways and a silent ninth seat above them decides which one speaks, or that none should. Every answer quotes your file or honestly refuses, and carries a sealed receipt a stranger can re-derive.",
+   "lane": {
+    "id": "zod-claims",
+    "accepts": "a recorded run: how many problems were planned, and a record for each",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"planned\":2,\"records\":[{\"before\":false,\"after\":true},{\"before\":true,\"after\":true}]}",
     "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
    },
    "judge": {

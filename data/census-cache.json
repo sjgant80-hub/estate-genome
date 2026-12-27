@@ -44,7 +44,7 @@
    "checkedAt": "2026-12-26T05:23:21.997Z"
   },
   "assertion-store": {
-   "oid": "03be342521428a882b4e86851a6ce36a8410acc6",
+   "oid": "4e15456d8e242119b55d7e55060061da1a1ef503",
    "checker": "80cc6eb9613df6f5",
    "verdict": "part",
    "line": "NOT ADMITTED: a part (0 of 4: describe no, verify no, prune no, boundary no)",
@@ -54,7 +54,7 @@
     "prune: the health hook did not run; the tombstone was not tried",
     "boundary: the lane check did not run on the in-lane sample; the lane check did not run on the out-of-lane sample"
    ],
-   "checkedAt": "2026-12-26T05:23:23.446Z"
+   "checkedAt": "2026-12-27T05:22:59.604Z"
   },
   "break-it": {
    "oid": "840e2ea311faec3cb817371e515c1c220e576f41",
@@ -89,12 +89,12 @@
    "checkedAt": "2026-12-24T05:23:15.569Z"
   },
   "estate-genome": {
-   "oid": "96f55fcc00c56edb84130f1071c06f16baff5e39",
+   "oid": "63c0a533b51a436320df2ac0c677768e47f4ec21",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-26T05:23:26.929Z"
+   "checkedAt": "2026-12-27T05:23:02.258Z"
   },
   "falljustice": {
    "oid": "debecc0fa8f359b91a9ed0d809374fc7b87e4349",
@@ -111,6 +111,22 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "checkedAt": "2026-12-26T05:23:28.566Z"
+  },
+  "flatland-proof": {
+   "oid": "5bb22028e4767fad79cfb347665e3136d7b47543",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-27T05:23:03.439Z"
+  },
+  "fold-confinement": {
+   "oid": "ca3a72368484f59e2d0af19352a8448a2f0aaabe",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-27T05:23:04.811Z"
   },
   "gate-diffusion": {
    "oid": "066a91eda1cd4770f2d3866d9724e9e8317af58c",
@@ -169,12 +185,12 @@
    "checkedAt": "2026-12-24T05:23:24.923Z"
   },
   "kar-conform": {
-   "oid": "80126d4ded82f862c2f0e3ffe82d6ce35d83b1bf",
+   "oid": "100a5a3dedfe1334e13300bd11246bbb83c91fe3",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-24T05:23:26.059Z"
+   "checkedAt": "2026-12-27T05:23:05.880Z"
   },
   "kar-consentdecay": {
    "oid": "11f695a8631882c93473593d31cfe6e0332fec42",
@@ -201,12 +217,12 @@
    "checkedAt": "2026-12-24T05:23:29.582Z"
   },
   "kar-femto-swarm": {
-   "oid": "7b511076da0268f38a69692298f4800e9628d946",
+   "oid": "451d766f8dcee7896091d38884fc3856a5623758",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-26T05:23:35.558Z"
+   "checkedAt": "2026-12-27T05:23:06.999Z"
   },
   "kar-glyphguard": {
    "oid": "c792755112cb6a0c60b8ccc86aa1240adf1430d5",
@@ -233,12 +249,12 @@
    "checkedAt": "2026-12-24T05:23:33.159Z"
   },
   "kar-light-context": {
-   "oid": "dbae9c6c574941a53d80f1b8bae26adfe9bac519",
+   "oid": "f4234f1335b15eab3a2dbd3d96ab602bb1a1cbff",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-26T05:23:37.189Z"
+   "checkedAt": "2026-12-27T05:23:08.172Z"
   },
   "kar-quorumfloor": {
    "oid": "6794e2ea832611b9ae76357e3fceb2c99103d169",
@@ -569,12 +585,20 @@
    "checkedAt": "2026-12-24T05:24:15.081Z"
   },
   "world-engine": {
-   "oid": "c5d713365915bef4f23614e008ec41719afcf6f5",
+   "oid": "869d4ef37f064419f2d6b84e8f92a4014007df2b",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-26T05:24:22.686Z"
+   "checkedAt": "2026-12-27T05:23:10.899Z"
+  },
+  "zod-rune": {
+   "oid": "25815e9e648e569409ac79d774d3a6bdfecf96c9",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-27T05:23:12.188Z"
   }
  }
 }
