@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-27T05:23:12.195Z",
- "scanned": 1859,
+ "generated": "2026-12-28T05:25:10.876Z",
+ "scanned": 1863,
  "archived": 135,
- "live": 1724,
- "declared": 74,
- "describes": 73,
- "admitted": 73,
+ "live": 1728,
+ "declared": 76,
+ "describes": 75,
+ "admitted": 75,
  "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1650,
+ "genomeLess": 1652,
  "cells": [
   {
    "name": "agent-audit-conformance",
@@ -115,6 +115,12 @@
   {
    "name": "git-revert-for-ai",
    "lane": "git-revert-for-ai-claims",
+   "describes": true,
+   "verdict": "cell"
+  },
+  {
+   "name": "hash-proof",
+   "lane": "hash-proof-claims",
    "describes": true,
    "verdict": "cell"
   },
@@ -289,6 +295,12 @@
   {
    "name": "live-weights",
    "lane": "live-weights-claims",
+   "describes": true,
+   "verdict": "cell"
+  },
+  {
+   "name": "mind-law-predicts",
+   "lane": "mind-law-predicts-claims",
    "describes": true,
    "verdict": "cell"
   },
@@ -510,9 +522,8 @@
     "boundary: the lane check did not run on the in-lane sample; the lane check did not run on the out-of-lane sample"
    ],
    "oid": "4e15456d8e242119b55d7e55060061da1a1ef503",
-   "reused": false,
-   "checkedAt": "2026-12-27T05:22:59.604Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-27T05:22:59.604Z"
   },
   {
    "name": "break-it",
@@ -550,9 +561,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "63c0a533b51a436320df2ac0c677768e47f4ec21",
+   "oid": "4d4c82ea430af700d7a573c7e1128190d239fcdd",
    "reused": false,
-   "checkedAt": "2026-12-27T05:23:02.258Z",
+   "checkedAt": "2026-12-28T05:25:07.586Z",
    "why": "its HEAD moved"
   },
   {
@@ -576,18 +587,17 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "5bb22028e4767fad79cfb347665e3136d7b47543",
-   "reused": false,
-   "checkedAt": "2026-12-27T05:23:03.439Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-27T05:23:03.439Z"
   },
   {
    "name": "fold-confinement",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "ca3a72368484f59e2d0af19352a8448a2f0aaabe",
+   "oid": "9495e6912bcc7c4ba0aca0f9a02bccf3e2dd1e27",
    "reused": false,
-   "checkedAt": "2026-12-27T05:23:04.811Z",
-   "why": "not checked before"
+   "checkedAt": "2026-12-28T05:25:08.712Z",
+   "why": "its HEAD moved"
   },
   {
    "name": "gate-diffusion",
@@ -612,6 +622,15 @@
    "oid": "254889d11d3c2ba2cac9cc0b0d481cabbc407636",
    "reused": true,
    "checkedAt": "2026-12-26T05:23:32.333Z"
+  },
+  {
+   "name": "hash-proof",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "oid": "bc0234dacbd842868a1bcac62b1308c2a116b47d",
+   "reused": false,
+   "checkedAt": "2026-12-28T05:25:09.773Z",
+   "why": "not checked before"
   },
   {
    "name": "house-standard",
@@ -650,9 +669,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "100a5a3dedfe1334e13300bd11246bbb83c91fe3",
-   "reused": false,
-   "checkedAt": "2026-12-27T05:23:05.880Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-27T05:23:05.880Z"
   },
   {
    "name": "kar-consentdecay",
@@ -683,9 +701,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "451d766f8dcee7896091d38884fc3856a5623758",
-   "reused": false,
-   "checkedAt": "2026-12-27T05:23:06.999Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-27T05:23:06.999Z"
   },
   {
    "name": "kar-glyphguard",
@@ -716,9 +733,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "f4234f1335b15eab3a2dbd3d96ab602bb1a1cbff",
-   "reused": false,
-   "checkedAt": "2026-12-27T05:23:08.172Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-27T05:23:08.172Z"
   },
   {
    "name": "kar-quorumfloor",
@@ -847,6 +863,15 @@
    "oid": "598fdb2bc0f0e114ec49cdb0fae09bc2759fe0f5",
    "reused": true,
    "checkedAt": "2026-12-26T05:23:42.495Z"
+  },
+  {
+   "name": "mind-law-predicts",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "oid": "e2c38a9ed47f1793da466a597911e064d4f511c7",
+   "reused": false,
+   "checkedAt": "2026-12-28T05:25:10.874Z",
+   "why": "not checked before"
   },
   {
    "name": "ministry-chamber",
@@ -1053,37 +1078,35 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "869d4ef37f064419f2d6b84e8f92a4014007df2b",
-   "reused": false,
-   "checkedAt": "2026-12-27T05:23:10.899Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2026-12-27T05:23:10.899Z"
   },
   {
    "name": "zod-rune",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "25815e9e648e569409ac79d774d3a6bdfecf96c9",
-   "reused": false,
-   "checkedAt": "2026-12-27T05:23:12.188Z",
-   "why": "not checked before"
+   "reused": true,
+   "checkedAt": "2026-12-27T05:23:12.188Z"
   }
  ],
  "cache": {
   "on": true,
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
-  "checked": 74,
-  "hits": 65,
-  "misses": 9,
-  "hitRate": 87.8,
+  "checked": 76,
+  "hits": 72,
+  "misses": 4,
+  "hitRate": 94.7,
   "why": {
-   "same HEAD, same checker, under 7 days old": 65,
-   "its HEAD moved": 6,
-   "not checked before": 3
+   "same HEAD, same checker, under 7 days old": 72,
+   "its HEAD moved": 2,
+   "not checked before": 2
   }
  },
  "took": {
-  "listingMs": 134334,
-  "checkingMs": 13788,
-  "totalMs": 148122
+  "listingMs": 132215,
+  "checkingMs": 7910,
+  "totalMs": 140125
  }
 }
