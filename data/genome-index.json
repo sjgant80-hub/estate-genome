@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T05:25:10.876Z",
+ "generated": "2026-12-29T05:31:40.071Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -99,6 +99,26 @@
    },
    "judge": {
     "what": "a ledger is verified only when every hash, signature and decision in it re-derives"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "alpha-sieve",
+   "repo": "sjgant80-hub/alpha-sieve",
+   "kind": "repo",
+   "purpose": "Drop in a price, a tick file, a macro series or a company filing. See the cycles it really holds, chosen in one window and proved in a later one, and get a straight NO READ when two readers cancel out. Everything runs in the browser, and every result leaves as a signed receipt anyone can check.",
+   "lane": {
+    "id": "alpha-sieve-gate",
+    "accepts": "three readers, macro, flow and risk, each with whole numbers from 0 to 8 for a rise and for a fall",
+    "refuses": "anything that is not three readers"
+   },
+   "interface": {
+    "in": "{\"macro\":[3,0],\"flow\":[2,0],\"risk\":[1,1]}",
+    "out": "verified when the three can be read together; unverified when a pair of them cancels to exactly zero, which is NO READ; refused when what is given is not three readers"
+   },
+   "judge": {
+    "what": "the refusal: two readers that share no support multiply to exactly zero in sixteen dimensions, and then there is no reading"
    },
    "escalate": "kar",
    "verdict": "cell"
@@ -1019,6 +1039,26 @@
    },
    "judge": {
     "what": "a record of one ruling is verified only when the Secretary's rule, run again on the same answers, keeps or flags as the record claims, with the same answer"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "morpholab",
+   "repo": "sjgant80-hub/morpholab",
+   "kind": "repo",
+   "purpose": "A living tank: drop a file in, a body grows from its bytes, cut it, and it heals from local signalling alone. Every run exports a genome, an STL and a receipt, and a receipt can be made again, byte for byte, on any machine.",
+   "lane": {
+    "id": "morpholab-receipt",
+    "accepts": "a MorphoLab receipt: the genome, the arm, the tank, every cut with its tick, and the digest of the body the run ended with",
+    "refuses": "anything that is not a MorphoLab receipt"
+   },
+   "interface": {
+    "in": "{\"v\":\"morpholab-receipt/1\",\"genome\":{...},\"arm\":\"law\",\"tank\":{...},\"ticks\":45,\"cuts\":[...],\"body\":\"<sha-256>\",\"id\":\"<sha-256>\"}",
+    "out": "verified when the receipt is whole and the run, made again from its genome, ends with the body it names; unverified when it was changed or the body differs; refused when it is not a receipt"
+   },
+   "judge": {
+    "what": "a receipt is verified only when the run it describes, made again from the genome alone, ends with the same body, site for site"
    },
    "escalate": "kar",
    "verdict": "cell"
