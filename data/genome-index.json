@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:31:40.071Z",
+ "generated": "2026-12-30T05:23:23.969Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -239,6 +239,26 @@
    },
    "judge": {
     "what": "a claimed verdict on a letter's citations is right when falljustice's own checkLetter() gives the same verdict: it vouches only for the hand-verified table and flags pseudo-law first"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "fallstate",
+   "repo": "sjgant80-hub/fallstate",
+   "kind": "repo",
+   "purpose": "Loads a skill into a frozen AI as a small file, with no weight changed, and makes new skill files from a few answers, in the browser. A damaged or foreign skill file is refused with its reason.",
+   "lane": {
+    "id": "fallstate-skill",
+    "accepts": "a skill file, of either version this page opens",
+    "refuses": "anything that does not say it is a skill file"
+   },
+   "interface": {
+    "in": "{\"v\":\"fallstate-skill/1\",\"name\":\"Tiny\",\"model\":\"example\",\"layer\":1,\"d\":3,\"data\":\"ADgAvABA\",\"check\":\"744b292c\"}",
+    "out": "verified when its checksum, its layer and its numbers all check out; unverified when it is damaged or incomplete; refused when it is not a skill file"
+   },
+   "judge": {
+    "what": "a skill file is verified only when its checksum, its layer and its vector all check out"
    },
    "escalate": "kar",
    "verdict": "cell"

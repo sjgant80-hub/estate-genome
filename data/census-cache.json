@@ -44,12 +44,12 @@
    "checkedAt": "2026-12-26T05:23:21.997Z"
   },
   "alpha-sieve": {
-   "oid": "0c29f1679f1356a5930b5d85bc48e05ab9923e19",
+   "oid": "4f6d5dd36957b07531d6bffd075013b87c352fb6",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-29T05:31:29.759Z"
+   "checkedAt": "2026-12-30T05:23:18.939Z"
   },
   "assertion-store": {
    "oid": "4e15456d8e242119b55d7e55060061da1a1ef503",
@@ -97,12 +97,12 @@
    "checkedAt": "2026-12-24T05:23:15.569Z"
   },
   "estate-genome": {
-   "oid": "c84ea86fbb88fa9287947880ddc8dd80f11f8d84",
+   "oid": "711795e6b2993b7fe7a6e7c4cfaed1639295042a",
    "checker": "80cc6eb9613df6f5",
    "verdict": "cell",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "checkedAt": "2026-12-29T05:31:34.363Z"
+   "checkedAt": "2026-12-30T05:23:21.501Z"
   },
   "falljustice": {
    "oid": "debecc0fa8f359b91a9ed0d809374fc7b87e4349",
@@ -111,6 +111,14 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "checkedAt": "2026-12-24T05:23:19.587Z"
+  },
+  "fallstate": {
+   "oid": "5e69131547c2aeda5dd16c8e70feb9428b523f16",
+   "checker": "80cc6eb9613df6f5",
+   "verdict": "cell",
+   "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
+   "reasons": [],
+   "checkedAt": "2026-12-30T05:23:23.958Z"
   },
   "fallvision": {
    "oid": "986aba95cf04e0e0a7da39147061e6a08d0da36e",
