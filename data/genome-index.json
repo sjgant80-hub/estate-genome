@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:23:23.969Z",
+ "generated": "2026-12-31T05:24:42.574Z",
  "owner": "sjgant80-hub",
  "about": "Admitted cells of the estate genome: each passed its birth check on a fresh clone when this was made. Route by lane.",
  "cells": [
@@ -979,6 +979,26 @@
    },
    "judge": {
     "what": "a run is verified only when every pre-registered claim (T1-T7) passes on it"
+   },
+   "escalate": "kar",
+   "verdict": "cell"
+  },
+  {
+   "name": "maze-mind",
+   "repo": "sjgant80-hub/maze-mind",
+   "kind": "repo",
+   "purpose": "Draw a maze this AI has never seen and put the goal anywhere: it finds the way with no retraining. Its pass marks and the AI itself are locked before the exam, and the page marks every result again.",
+   "lane": {
+    "id": "maze-mind-claims",
+    "accepts": "a recorded exam run: one row for each maze",
+    "refuses": "anything that is not a run"
+   },
+   "interface": {
+    "in": "{\"rows\":[{\"side\":8,\"kind\":\"walls\",\"i\":0,\"d\":6,\"ok\":1,\"steps\":6,\"straight\":0}]}",
+    "out": "verified when every pass mark is met on the run; unverified when any is missed; refused when what is given is not a run"
+   },
+   "judge": {
+    "what": "a run is verified only when every pre-registered claim passes on it"
    },
    "escalate": "kar",
    "verdict": "cell"
