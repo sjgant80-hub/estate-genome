@@ -13549,6 +13549,491 @@
    "repo": "zod-rune",
    "verdict": "cell",
    "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "agent-audit-conformance",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "ai-black-box",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "ai-continuity-engine",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "ai-public-interest-auditor",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "ai-sovereign-identity",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "alpha-sieve",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "assertion-store",
+   "verdict": "part",
+   "failing": [
+    "describe",
+    "verify",
+    "prune",
+    "boundary"
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "break-it",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "browser-swarm",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "consumer-rights-cell",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "docdecdemo",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "estate-genome",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "falljustice",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "fallstate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "fallvision",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "flatland-proof",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "fold-confinement",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "gate-diffusion",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "genome-fold",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "git-revert-for-ai",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "hash-proof",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "house-standard",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-alerttriage",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-benfordgap",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-citelock",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-conform",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-consentdecay",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-driftscore",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-fairshare",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-femto-swarm",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-glyphguard",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-irhelper",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-isolationgate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-light-context",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-quorumfloor",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-quorumgate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-quorumveil",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-redactseal",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-scopeguard",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-spendwall",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-tally",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "kar-veil",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "key-bridge",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "konomi-ablate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "konomi-clean",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "konomi-export",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "konomi-mesh",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "konomi-regress",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "let-there-be-light",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "live-weights",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "maze-mind",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "mind-law-predicts",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "ministry-chamber",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "ministry-constitution",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "ministry-secretary",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "morpholab",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "node-weld",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "one-way-seam",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "openkonomi",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "pixelwhisperer",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "pq-migrate",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "provable-agent-trust",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "quantum-exposure",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "seam-check",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "self-optimizing-harness",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "sovereign-compliance",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "sovereign-law",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "sovereign-mind",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "sovereign-workbench",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "the-climb",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "the-crystal",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "the-distillation",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "the-seed",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "the-verifier-set",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "the-weave",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "trust-rail",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "twelve-faces",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "witness-kit",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "world-engine",
+   "verdict": "cell",
+   "failing": []
+  },
+  {
+   "day": "2027-01-01",
+   "repo": "zod-rune",
+   "verdict": "cell",
+   "failing": []
   }
  ]
 }
