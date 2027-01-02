@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-01T05:24:28.222Z",
- "scanned": 1869,
+ "generated": "2027-01-02T05:23:25.212Z",
+ "scanned": 1870,
  "archived": 135,
- "live": 1734,
+ "live": 1735,
  "declared": 80,
  "describes": 79,
  "admitted": 79,
  "notAdmitted": 1,
  "unchecked": 0,
- "genomeLess": 1654,
+ "genomeLess": 1655,
  "cells": [
   {
    "name": "agent-audit-conformance",
@@ -570,9 +570,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "0a5a6dc3a704117774753560bc6d943989d36c2b",
-   "reused": false,
-   "checkedAt": "2027-01-01T05:24:16.118Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2027-01-01T05:24:16.118Z"
   },
   {
    "name": "consumer-rights-cell",
@@ -594,9 +593,9 @@
    "name": "estate-genome",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "ce3809757a98bf584a12ff0cebab202106cd708c",
+   "oid": "e8c92eba90f8c5fe3574a44f7f64b23956603d8f",
    "reused": false,
-   "checkedAt": "2027-01-01T05:24:18.551Z",
+   "checkedAt": "2027-01-02T05:23:21.086Z",
    "why": "its HEAD moved"
   },
   {
@@ -611,9 +610,9 @@
    "name": "fallstate",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
-   "oid": "dad94591f90011f8a598038283c786d4aba04af9",
+   "oid": "28b193163f0ae922d6b3da7fad1c0708d09a87c9",
    "reused": false,
-   "checkedAt": "2027-01-01T05:24:21.645Z",
+   "checkedAt": "2027-01-02T05:23:25.193Z",
    "why": "its HEAD moved"
   },
   {
@@ -821,9 +820,8 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "75b1b66781f895482ddd8762bfcae2cce93a2f49",
-   "reused": false,
-   "checkedAt": "2027-01-01T05:24:22.599Z",
-   "why": "the verdict is 7 or more days old"
+   "reused": true,
+   "checkedAt": "2027-01-01T05:24:22.599Z"
   },
   {
    "name": "kar-tally",
@@ -1062,45 +1060,40 @@
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9cae37b8a407a5e1e0aa4b4414b7349df5b296f2",
-   "reused": false,
-   "checkedAt": "2027-01-01T05:24:23.601Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2027-01-01T05:24:23.601Z"
   },
   {
    "name": "the-crystal",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9e403eb8df6f43dea63efcbb368f498006acf4a6",
-   "reused": false,
-   "checkedAt": "2027-01-01T05:24:24.815Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2027-01-01T05:24:24.815Z"
   },
   {
    "name": "the-distillation",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "f843cc597fab74907e26285a778f53f3805f83d2",
-   "reused": false,
-   "checkedAt": "2027-01-01T05:24:26.072Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2027-01-01T05:24:26.072Z"
   },
   {
    "name": "the-seed",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "9831079b8944aa522528ec551290a45018b85c36",
-   "reused": false,
-   "checkedAt": "2027-01-01T05:24:27.136Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2027-01-01T05:24:27.136Z"
   },
   {
    "name": "the-verifier-set",
    "line": "ADMITTED: a cell (4 of 4: describe yes, verify yes, prune yes, boundary yes)",
    "reasons": [],
    "oid": "576f6b963f5bfb5bd30a830520f4b29b9573696e",
-   "reused": false,
-   "checkedAt": "2027-01-01T05:24:28.214Z",
-   "why": "its HEAD moved"
+   "reused": true,
+   "checkedAt": "2027-01-01T05:24:28.214Z"
   },
   {
    "name": "the-weave",
@@ -1156,18 +1149,17 @@
   "checker": "80cc6eb9613df6f5",
   "maxAgeDays": 7,
   "checked": 80,
-  "hits": 71,
-  "misses": 9,
-  "hitRate": 88.8,
+  "hits": 78,
+  "misses": 2,
+  "hitRate": 97.5,
   "why": {
-   "same HEAD, same checker, under 7 days old": 71,
-   "the verdict is 7 or more days old": 2,
-   "its HEAD moved": 7
+   "same HEAD, same checker, under 7 days old": 78,
+   "its HEAD moved": 2
   }
  },
  "took": {
-  "listingMs": 127070,
-  "checkingMs": 13624,
-  "totalMs": 140694
+  "listingMs": 133889,
+  "checkingMs": 6883,
+  "totalMs": 140772
  }
 }
